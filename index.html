@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STELUZZ | Páginas web, computadoras y tarjetas NFC en Quito</title>
+<meta name="description" content="Páginas web con WhatsApp, armado de computadoras y tarjetas NFC para conseguir reseñas en Google. Quito, Ecuador.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&family=Unbounded:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+@property --rgb{syntax:'<color>';initial-value:#ff2e88;inherits:true}
+@property --a{syntax:'<angle>';initial-value:0deg;inherits:false}
+:root{--bg:#090a0f;--sf:#14161f;--tx:#f5f4ee;--mu:#a3a7b8;--ln:#262a3a;--ac:#19e3ff;--on:#041016;--r:20px}
+body[data-v=web]{--ac:#4d6bff;--on:#fff;--bg:#080b1c;--sf:#111632;--ln:#242c55}
+body[data-v=pcs]{--ac:var(--rgb);--bg:#0a0a12}
+body[data-v=nfc]{--bg:#f2f5ff;--sf:#fff;--tx:#0b1230;--mu:#4a5580;--ln:#d5dcf5;--ac:#2f5bff;--on:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.65 "Instrument Sans",system-ui,sans-serif;transition:background .5s,color .5s;overflow-x:hidden}
+body.rb{animation:rbw 6s linear infinite}
+@keyframes rbw{0%,100%{--rgb:#ff2e88}20%{--rgb:#ff7a2e}40%{--rgb:#3dff9a}60%{--rgb:#19e3ff}80%{--rgb:#8a5cff}}
+body[data-v=pcs]::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(60% 50% at 80% 8%,color-mix(in srgb,var(--rgb) 34%,transparent),transparent),radial-gradient(50% 40% at 0 100%,color-mix(in srgb,var(--rgb) 20%,transparent),transparent)}
+#bg{position:fixed;inset:-4%;z-index:-2;background:linear-gradient(180deg,rgba(9,10,15,.3),#090a0f 95%),radial-gradient(60% 50% at 80% 20%,rgba(138,92,255,.38),transparent),radial-gradient(50% 40% at 10% 60%,rgba(25,227,255,.22),transparent),url(assets/pc-rgb.jpg) 50% 45%/cover;filter:saturate(1.4);transform:translate(var(--px,0),var(--py,0));transition:opacity .5s}
+body:not([data-v=home]) #bg{opacity:0}
+h1,h2,h3{font-family:Unbounded,sans-serif;line-height:1.08;letter-spacing:-.03em;margin:0 0 .5em}
+h1{font-size:clamp(2rem,6.2vw,4.8rem);font-weight:900;max-width:15ch}
+h2{font-size:clamp(1.5rem,3.6vw,2.4rem);font-weight:700}
+h3{font-size:1.1rem;font-weight:700}
+p{margin:0 0 1em;max-width:60ch}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 70%,transparent);backdrop-filter:blur(14px)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.logo img{height:28px;display:block}
+.lg-b{display:none!important}
+body[data-v=nfc] .lg-w{display:none!important}
+body[data-v=nfc] .lg-b{display:block!important}
+nav{display:flex;gap:24px;font-weight:600;font-size:.95rem}
+nav a{text-decoration:none;color:var(--mu);transition:color .2s}
+nav a:hover{color:var(--tx)}
+.btn{display:inline-block;padding:.85em 1.5em;border-radius:999px;font:700 1rem "Instrument Sans",sans-serif;text-decoration:none;border:1px solid var(--ln);color:var(--tx);background:none;cursor:pointer;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.p{background:var(--ac);color:var(--on);border:0}
+.view{display:none}.view.on{display:block}
+.pad{padding:56px 0 80px}
+.back{display:inline-block;margin-bottom:26px;color:var(--mu);text-decoration:none;font-weight:600}
+.sub{color:var(--mu);font-size:1.12rem}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+/* Inicio */
+.hero{min-height:calc(100vh - 64px);display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:70px}
+.hero h1,.hero p,.hero .cta{animation:up .9s both}
+.hero p{animation-delay:.15s}.hero .cta{animation-delay:.3s}
+@keyframes up{from{opacity:0;transform:translateY(24px)}}
+.sheet{background:var(--bg);position:relative;padding:80px 0}
+.hint{color:var(--mu);margin-bottom:10px}
+.stage3d{height:440px;perspective:1100px;display:grid;place-items:center;overflow:hidden;cursor:grab;touch-action:pan-y;user-select:none}
+.stage3d:active{cursor:grabbing}
+.ring{position:relative;width:230px;height:320px;transform-style:preserve-3d}
+.it{position:absolute;inset:0;border-radius:var(--r);overflow:hidden;border:1px solid var(--ln);background:var(--sf);display:flex;flex-direction:column;cursor:pointer}
+.it[data-f="1"]{border-color:var(--k);box-shadow:0 0 40px color-mix(in srgb,var(--k) 40%,transparent)}
+.art{flex:1;display:grid;place-items:center;background-size:cover;background-position:center}
+.lb{padding:16px 18px;background:rgba(9,10,15,.82)}
+.lb h3{margin:0 0 4px;color:#fff}.lb small{color:#a3a7b8}
+.mph{width:92px;height:168px;border:4px solid #fff;border-radius:20px;background:linear-gradient(#4d6bff 22%,#fff 22% 40%,#e7ebff 40% 58%,#fff 58% 76%,#e7ebff 76%)}
+.mcard{width:104px;height:164px;background:#fff;border-radius:12px;display:grid;place-items:center;font:900 54px Unbounded;color:#4285f4;transform:rotate(8deg)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;margin-top:80px}
+.facts b{display:block;font:900 clamp(2.6rem,6vw,4.2rem)/1 Unbounded;color:var(--ac)}
+.facts span{color:var(--mu)}
+/* Web */
+.split{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:center}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+.tab{padding:.5em 1.1em;border-radius:999px;border:1px solid var(--ln);background:none;color:var(--tx);font:600 .95rem "Instrument Sans";cursor:pointer}
+.tab.on{background:var(--ac);color:var(--on);border-color:var(--ac)}
+.pwrap{display:grid;place-items:center}
+.phone{width:262px;height:490px;border-radius:38px;border:7px solid #1d2240;background:#fff;color:#111;overflow:hidden;position:relative;box-shadow:0 40px 80px rgba(77,107,255,.35);animation:fl 6s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-12px)}}
+.phh{padding:30px 18px 16px;color:#fff;font:700 1.1rem Unbounded}
+.phh small{display:block;font:600 .72rem "Instrument Sans";opacity:.85}
+.pi{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid #eee}
+.pi i{font-style:normal;font-size:1.8rem}
+.pi b{flex:1;font-size:.9rem;line-height:1.3}.pi em{display:block;font-style:normal;color:#666;font-weight:600}
+.pi button{border:0;color:#fff;font:700 .8rem "Instrument Sans";padding:.5em .9em;border-radius:999px;cursor:pointer}
+.toast{position:absolute;left:12px;right:12px;bottom:-90px;background:#25d366;color:#fff;padding:12px;border-radius:14px;font-size:.82rem;font-weight:600;transition:bottom .4s}
+.toast.show{bottom:14px}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:70px}
+.plan{padding:26px;border-radius:var(--r);background:var(--sf);border:1px solid var(--ln)}
+.plan b{display:block;font:900 1.7rem Unbounded;color:var(--ac);margin:.3em 0 .5em}
+.plan b small{font:600 .85rem "Instrument Sans";color:var(--mu)}
+.plan ul{margin:0;padding-left:1.1em;color:var(--mu)}
+.note{color:var(--mu);font-size:.92rem;margin-top:18px}
+/* PCs */
+.dots{display:flex;gap:10px;align-items:center;margin:18px 0 34px}
+.dot{width:34px;height:34px;border-radius:50%;border:2px solid var(--tx);cursor:pointer;background:var(--c);transition:transform .2s}
+.dot:hover{transform:scale(1.15)}
+.dot.rbd{background:conic-gradient(#ff2e88,#ff7a2e,#3dff9a,#19e3ff,#8a5cff,#ff2e88)}
+.strips{display:flex;gap:10px;height:430px}
+.strip{flex:1;border-radius:var(--r);background-size:cover;background-position:center;position:relative;overflow:hidden;border:2px solid var(--ln);transition:flex .6s cubic-bezier(.2,.8,.2,1),border-color .3s}
+.strip:hover,.strip:focus{flex:4;border-color:var(--rgb)}
+.strip::after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,color-mix(in srgb,var(--rgb) 30%,transparent),transparent 62%);mix-blend-mode:screen;pointer-events:none;transition:opacity .4s}
+.strip:hover::after{opacity:.55}
+.strip span{z-index:1;position:absolute;left:0;right:0;bottom:0;padding:18px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-weight:700;color:#fff}
+.build{margin-top:60px;padding:30px;border-radius:var(--r);background:var(--sf);border:1px solid var(--ln);display:grid;gap:14px}
+label{font-weight:600;font-size:.92rem}
+input,select,textarea{width:100%;margin-top:6px;padding:12px 14px;border-radius:12px;border:1px solid var(--ln);background:var(--bg);color:var(--tx);font:inherit}
+input[type=range]{padding:0;accent-color:var(--ac)}
+textarea{min-height:90px;resize:vertical}
+.res{padding:16px;border-radius:14px;border-left:4px solid var(--ac);background:color-mix(in srgb,var(--ac) 10%,transparent)}
+/* NFC */
+.nfcgrid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.stage{display:flex;align-items:center;justify-content:center;gap:0;min-height:430px;perspective:900px}
+.card{flex:none;width:clamp(140px,19vw,220px);aspect-ratio:54/86;background:#fff;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#222;text-align:center;box-shadow:0 30px 60px rgba(47,91,255,.28),0 4px 12px rgba(0,0,0,.12);animation:tap 6s ease-in-out infinite;position:relative;z-index:2}
+@keyframes tap{0%,100%{transform:rotateY(-20deg) rotateX(8deg) rotateZ(6deg)}45%,62%{transform:rotateY(-4deg) rotateZ(2deg) translateX(clamp(60px,9vw,100px))}}
+.card svg{width:56px}
+.g{font:900 76px/1 Unbounded;background:conic-gradient(#4285f4 0 25%,#34a853 0 50%,#fbbc05 0 75%,#ea4335 0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stars{color:#fbbc05;letter-spacing:3px}
+.card small{font:700 .95rem/1.2 "Instrument Sans";color:#777}
+.ph2{flex:none;width:clamp(110px,15vw,150px);height:clamp(220px,30vw,290px);border-radius:26px;border:6px solid #0b1230;background:#fff;color:#111;display:grid;place-content:center;gap:6px;text-align:center;font-weight:700;font-size:.8rem;margin-left:-24px}
+.ph2 .stars2{font-size:1.5rem;letter-spacing:2px;background:linear-gradient(90deg,#fbbc05 50%,#cfd6f5 0) 100% 0/200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:fillb 6s infinite}
+@keyframes fillb{0%,50%{background-position:100% 0}70%,100%{background-position:0 0}}
+.nfcprice{display:inline-block;padding:14px 22px;border-radius:14px;background:var(--sf);border:1px solid var(--ln);margin:6px 0 22px}
+.nfcprice b{font:900 1.5rem Unbounded;color:var(--ac)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:26px 0;display:grid;gap:14px}
+.steps li{counter-increment:s;padding-left:54px;position:relative;font-weight:600}
+.steps li::before{content:counter(s);position:absolute;left:0;top:-4px;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--ac);color:var(--ac);font:700 .95rem Unbounded}
+/* Contacto */
+footer{background:var(--bg);border-top:1px solid var(--ln);padding:64px 0 36px;position:relative}
+.fg{display:grid;grid-template-columns:1.1fr .9fr;gap:40px}
+form{display:grid;gap:12px}
+.soc{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.soc a{text-decoration:none;color:var(--mu)}.soc a:hover{color:var(--ac)}
+.copy{margin-top:40px;color:var(--mu);font-size:.9rem}
+#portal{position:fixed;inset:0;z-index:50;pointer-events:none;clip-path:circle(0 at var(--x,50%) var(--y,50%))}
+#portal.on{clip-path:circle(150vmax at var(--x) var(--y));transition:clip-path .55s cubic-bezier(.7,0,.3,1)}
+#portal.out{opacity:0;transition:opacity .5s}
+@media(max-width:760px){
+ nav{display:none}
+ .split,.nfcgrid,.fg{grid-template-columns:1fr}
+ .strips{flex-direction:column;height:560px}
+ .stage3d{height:400px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body data-v="home">
+<div id="bg"></div>
+<div id="portal"></div>
+
+<header class="top"><div class="wrap">
+ <a class="logo" href="#home" aria-label="STELUZZ, inicio"><img class="lg-w" src="assets/logo-blanco.png" alt="STELUZZ"><img class="lg-b" src="assets/logo-negro.png" alt="STELUZZ"></a>
+ <nav><a href="#web">Páginas web</a><a href="#pcs">Computadoras</a><a href="#nfc">Tarjetas NFC</a></nav>
+ <a class="btn p" href="#contacto">Cotiza gratis</a>
+</div></header>
+
+<main>
+<!-- INICIO -->
+<section class="view on" id="v-home">
+ <div class="wrap hero">
+  <h1>Que tu negocio se encuentre, se vea y se recuerde</h1>
+  <p class="sub">Páginas web, computadoras y tarjetas NFC desde Quito.</p>
+  <div class="cta"><a class="btn p" href="#mundos">Elegir un mundo</a><a class="btn" href="https://wa.me/593984079515?text=Hola%20STELUZZ%2C%20quiero%20cotizar" target="_blank" rel="noopener">WhatsApp</a></div>
+ </div>
+ <div class="sheet" id="mundos"><div class="wrap">
+  <h2>Elige un mundo</h2>
+  <p class="hint">Arrastra la rueda o toca uno para entrar.</p>
+  <div class="stage3d" id="stage"><div class="ring" id="ring">
+   <div class="it" data-go="web" style="--k:#4d6bff"><div class="art" style="background:linear-gradient(160deg,#1a2160,#4d6bff)"><div class="mph"></div></div><div class="lb"><h3>Páginas web</h3><small>Catálogo con WhatsApp</small></div></div>
+   <div class="it" data-go="pcs" style="--k:#ff2e88"><div class="art" style="background-image:url(assets/pc-azul.jpg)"></div><div class="lb"><h3>Computadoras</h3><small>Armado y cotización</small></div></div>
+   <div class="it" data-go="nfc" style="--k:#8a5cff"><div class="art" style="background:linear-gradient(160deg,#dfe6ff,#fff)"><div class="mcard">G</div></div><div class="lb"><h3>Tarjetas NFC</h3><small>Más reseñas en Google</small></div></div>
+  </div></div>
+  <div class="facts">
+   <div class="rv"><b>2024</b><span>Desde ese año trabajando en tecnología, en Quito.</span></div>
+   <div class="rv"><b>3</b><span>Computadoras armadas con cariño y a medida.</span></div>
+   <div class="rv"><b>20</b><span>Dólares cuesta una tarjeta NFC. Gratis con tu página web.</span></div>
+  </div>
+ </div></div>
+</section>
+
+<!-- WEB -->
+<section class="view" id="v-web"><div class="wrap pad">
+ <a class="back" href="#home">Volver al inicio</a>
+ <div class="split">
+  <div>
+   <h2>Tu catálogo, a un toque de WhatsApp</h2>
+   <p class="sub">Mira cómo se vería la página de distintos negocios. Toca un rubro y prueba el botón Pedir.</p>
+   <div class="tabs" id="tabs"></div>
+   <p class="note">Demos de ejemplo, no son clientes reales.</p>
+   <a class="btn p" href="#contacto" data-svc="Página web">Cotiza tu página gratis</a>
+  </div>
+  <div class="pwrap"><div class="phone" id="ph"></div></div>
+ </div>
+ <div class="plans">
+  <div class="plan rv"><h3>Catálogo Web + WhatsApp</h3><b>Desde $150</b><ul><li>Productos con fotos y precios</li><li>Botón de WhatsApp en cada uno</li><li>Se ve bien en celular</li><li>Tarjeta NFC de regalo</li></ul></div>
+  <div class="plan rv"><h3>Página de negocio</h3><b>Desde $250</b><ul><li>Inicio, servicios, galería y contacto</li><li>Mapa y horarios</li><li>Optimización básica para Google</li><li>Tarjeta NFC de regalo</li></ul></div>
+  <div class="plan rv"><h3>Mantenimiento</h3><b>$10 a $15 <small>al mes</small></b><ul><li>Cambios de fotos, precios y textos</li><li>Opcional</li></ul></div>
+ </div>
+ <p class="note">Dominio y hosting se pagan aparte, al costo. Un .com cuesta cerca de $15 al año.</p>
+</div></section>
+
+<!-- PCS -->
+<section class="view" id="v-pcs"><div class="wrap pad">
+ <a class="back" href="#home">Volver al inicio</a>
+ <h2>Tu computadora, con tu luz</h2>
+ <p class="sub">Elige un color y mira cómo cambia todo el ambiente.</p>
+ <div class="dots" id="dots">
+  <button class="dot" style="--c:#ff2e88" data-c="#ff2e88" aria-label="Rosa"></button>
+  <button class="dot" style="--c:#19e3ff" data-c="#19e3ff" aria-label="Cian"></button>
+  <button class="dot" style="--c:#3dff9a" data-c="#3dff9a" aria-label="Verde"></button>
+  <button class="dot" style="--c:#8a5cff" data-c="#8a5cff" aria-label="Violeta"></button>
+  <button class="dot" style="--c:#ff7a2e" data-c="#ff7a2e" aria-label="Naranja"></button>
+  <button class="dot rbd" data-c="rb" aria-label="Arcoíris"></button>
+ </div>
+ <div class="strips">
+  <div class="strip" tabindex="0" style="background-image:url(assets/pc-rgb.jpg)"><span>Negra con luces RGB</span></div>
+  <div class="strip" tabindex="0" style="background-image:url(assets/pc-blanca.jpg)"><span>Blanca con cristal templado</span></div>
+  <div class="strip" tabindex="0" style="background-image:url(assets/pc-azul.jpg)"><span>Negra con ventiladores azules</span></div>
+ </div>
+ <div class="build">
+  <h3>Arma tu idea de PC</h3>
+  <label>¿Para qué la quieres?<select id="uso"><option>Jugar</option><option>Estudiar</option><option>Diseñar y editar</option><option>Oficina</option></select></label>
+  <label>Presupuesto: <b id="pv">$800</b><input type="range" id="pr" min="300" max="2000" step="50" value="800"></label>
+  <div class="res" id="res"></div>
+  <button class="btn p" id="pq" type="button">Cotizar esta idea por WhatsApp</button>
+ </div>
+</div></section>
+
+<!-- NFC -->
+<section class="view" id="v-nfc"><div class="wrap pad">
+ <a class="back" href="#home">Volver al inicio</a>
+ <div class="nfcgrid">
+  <div>
+   <h2>Consigue más reseñas en Google con un toque</h2>
+   <p class="sub">Tu cliente acerca el celular a la tarjeta y se abre directo tu página de reseñas en Google Maps. Sin buscar tu negocio y sin escribir nada.</p>
+   <ol class="steps"><li>Pones la tarjeta en tu mostrador o caja</li><li>El cliente acerca su celular</li><li>Se abre tu página y deja sus estrellas</li></ol>
+   <div class="nfcprice"><b>$20</b> la tarjeta, lista con tu negocio. <b>Gratis</b> con tu página web.</div><br>
+   <a class="btn p" href="#contacto" data-svc="Tarjeta NFC">Pide tu tarjeta</a>
+   <p class="note">Funciona con la mayoría de celulares recientes.</p>
+  </div>
+  <div class="stage" aria-hidden="true">
+   <div class="card">
+    <svg viewBox="0 0 60 40" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round"><path d="M5 17a35 35 0 0 1 50 0"/><path d="M13 25a23 23 0 0 1 34 0"/><path d="M22 33a10 10 0 0 1 16 0"/></svg>
+    <span class="g">G</span><span class="stars">★★★★★</span>
+    <small>Déjanos tu reseña<br>en <b style="color:#4285f4">G</b><b style="color:#ea4335">o</b><b style="color:#fbbc05">o</b><b style="color:#4285f4">g</b><b style="color:#34a853">l</b><b style="color:#ea4335">e</b></small>
+   </div>
+   <div class="ph2"><span>Tu negocio</span><span class="stars2">★★★★★</span><span style="font-weight:600;color:#666">Deja tu reseña</span></div>
+  </div>
+ </div>
+</div></section>
+</main>
+
+<footer id="contacto"><div class="wrap">
+ <div class="fg">
+  <div>
+   <h2>Cuéntanos qué necesitas</h2>
+   <form id="f">
+    <label>Tu nombre<input name="n" required autocomplete="name"></label>
+    <label>¿Qué te interesa?<select name="s"><option>Página web</option><option>Computadora</option><option>Tarjeta NFC</option><option>Otra cosa</option></select></label>
+    <label>Mensaje<textarea name="m" placeholder="Ej.: Tengo una tienda de ropa y quiero mostrar mis productos"></textarea></label>
+    <button class="btn p" type="submit">Enviar por WhatsApp</button>
+   </form>
+  </div>
+  <div>
+   <h3>También nos encuentras en</h3>
+   <ul class="soc">
+    <li><a href="https://wa.me/593984079515" target="_blank" rel="noopener">WhatsApp: +593 98 407 9515</a></li>
+    <li><a href="https://www.instagram.com/steluzz_" target="_blank" rel="noopener">Instagram: @steluzz_</a></li>
+    <li><a href="https://www.tiktok.com/@steluzz_" target="_blank" rel="noopener">TikTok: @steluzz_</a></li>
+    <li><a href="mailto:steluzz.22@gmail.com">steluzz.22@gmail.com</a></li>
+   </ul>
+  </div>
+ </div>
+ <p class="copy">© 2026 STELUZZ. Quito, Ecuador.</p>
+</div></footer>
+
+<script>
+const $=s=>document.querySelector(s),WA='https://wa.me/593984079515?text=';
+/* Rutas y portal */
+const V=['web','pcs','nfc'],P=$('#portal'),BG={web:'#080b1c',pcs:'#0a0a12',nfc:'#f2f5ff',home:'#090a0f'};
+function route(){
+  const h=location.hash.slice(1);
+  if(h==='contacto'||h==='mundos'){$('#'+h).scrollIntoView();return}
+  const v=V.includes(h)?h:'home';
+  document.body.dataset.v=v;
+  document.querySelectorAll('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));
+  scrollTo(0,0);
+}
+function go(h,x,y){
+  P.style.background=BG[h];P.style.setProperty('--x',x+'px');P.style.setProperty('--y',y+'px');
+  P.classList.add('on');
+  setTimeout(()=>{location.hash=h;route();P.classList.add('out');setTimeout(()=>P.className='',520)},560);
+}
+addEventListener('hashchange',route);route();
+document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href^="#"]');if(!a)return;
+  const h=a.getAttribute('href').slice(1);
+  if(h==='home'||V.includes(h)){e.preventDefault();if(document.body.dataset.v!==(h==='home'?'home':h))go(h,e.clientX,e.clientY)}
+  if(a.dataset.svc)$('[name=s]').value=a.dataset.svc;
+});
+/* Fondo con parallax */
+addEventListener('mousemove',e=>{const b=document.body.style;b.setProperty('--px',((e.clientX/innerWidth-.5)*-24)+'px');b.setProperty('--py',((e.clientY/innerHeight-.5)*-16)+'px')});
+/* Rueda 3D */
+const ring=$('#ring'),its=[...ring.children],st=$('#stage');
+let ang=0,drag=false,hov=false,sx=0,moved=0,goal=null;
+function tick(){
+  if(goal!==null){ang+=(goal-ang)*.12;if(Math.abs(goal-ang)<.3)goal=null}
+  else if(!drag&&!hov)ang+=.15;
+  its.forEach((el,i)=>{
+    const a=ang+i*120,n=((a%360)+540)%360-180,c=(Math.cos(a*Math.PI/180)+1)/2;
+    el.style.transform=`rotateY(${a}deg) translateZ(300px)`;
+    el.style.opacity=.3+.7*c;el.dataset.f=Math.abs(n)<40?1:0;
+  });
+  requestAnimationFrame(tick);
+}
+tick();
+st.addEventListener('pointerdown',e=>{drag=true;sx=e.clientX;moved=0;goal=null});
+addEventListener('pointermove',e=>{if(!drag)return;const d=e.clientX-sx;sx=e.clientX;ang+=d*.45;moved+=Math.abs(d)});
+addEventListener('pointerup',()=>drag=false);
+st.addEventListener('mouseenter',()=>hov=true);st.addEventListener('mouseleave',()=>hov=false);
+its.forEach((el,i)=>el.addEventListener('click',e=>{
+  if(moved>6)return;
+  if(el.dataset.f==='1')go(el.dataset.go,e.clientX,e.clientY);
+  else{const n=((ang+i*120)%360+540)%360-180;goal=ang-n}
+}));
+/* Demos de tiendas */
+const D={Ropa:{c:'#ff5a8a',n:'Moda Quito',p:[['👕','Camiseta oversize','$18'],['👖','Jean clásico','$32'],['🧥','Chaqueta','$45']]},
+Comida:{c:'#ff8a1f',n:'Sabor Andino',p:[['🍔','Hamburguesa','$6'],['🍕','Pizza familiar','$12'],['🥤','Jugo natural','$2']]},
+Taller:{c:'#17b897',n:'Taller Express',p:[['🛢️','Cambio de aceite','$25'],['🔧','Revisión general','$30'],['🛞','Alineación','$20']]},
+Juguetes:{c:'#8a5cff',n:'Mundo Juguete',p:[['🧸','Peluche','$10'],['🧩','Rompecabezas','$8'],['🚗','Carro de control','$22']]}};
+function ph(k){
+  const d=D[k];
+  $('#ph').innerHTML=`<div class="phh" style="background:${d.c}">${d.n}<small>Demo de ejemplo</small></div>`+
+  d.p.map(p=>`<div class="pi"><i>${p[0]}</i><b>${p[1]}<em>${p[2]}</em></b><button style="background:${d.c}" data-m="${p[1]}">Pedir</button></div>`).join('')+'<div class="toast" id="ts"></div>';
+  document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t.textContent===k));
+}
+$('#tabs').innerHTML=Object.keys(D).map(k=>`<button class="tab">${k}</button>`).join('');
+$('#tabs').addEventListener('click',e=>{if(e.target.classList.contains('tab'))ph(e.target.textContent)});
+$('#ph').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  const t=$('#ts');t.textContent='WhatsApp: Hola, quiero pedir '+b.dataset.m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2300);
+});
+ph('Ropa');
+/* Colores RGB */
+$('#dots').addEventListener('click',e=>{
+  const d=e.target.closest('.dot');if(!d)return;
+  document.body.classList.toggle('rb',d.dataset.c==='rb');
+  if(d.dataset.c!=='rb')document.body.style.setProperty('--rgb',d.dataset.c);
+});
+/* Armador de PC */
+function idea(){
+  const p=+$('#pr').value,u=$('#uso').value;$('#pv').textContent='$'+p;
+  const t=p<500?'Equipo básico, ideal para tareas ligeras y clases en línea.':p<900?'Buen rendimiento para estudiar, diseñar y juegos ligeros.':p<1500?'PC potente para jugar fluido en Full HD y editar con comodidad.':'PC de alto rendimiento para jugar en calidad alta, diseñar y editar.';
+  $('#res').textContent=`${u} con $${p}: ${t} Es una idea inicial: la lista exacta de piezas llega por WhatsApp.`;
+}
+$('#pr').oninput=idea;$('#uso').onchange=idea;idea();
+$('#pq').onclick=()=>window.open(WA+encodeURIComponent(`Hola STELUZZ, quiero cotizar una computadora para: ${$('#uso').value}. Mi presupuesto es de $${$('#pr').value}.`),'_blank','noopener');
+/* Aparición al bajar */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.2});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%3)*.12+'s';io.observe(el)});
+/* Formulario */
+$('#f').addEventListener('submit',e=>{
+  e.preventDefault();const d=new FormData(e.target);
+  window.open(WA+encodeURIComponent(`Hola STELUZZ, soy ${d.get('n')}. Me interesa: ${d.get('s')}. ${d.get('m')}`),'_blank','noopener');
+});
+</script>
+</body>
+</html>
