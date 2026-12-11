@@ -518,6 +518,34 @@ body[data-v=pcs]{--bg:#f3f5f4;--sf:#ffffff;--tx:#0f1512;--mu:#5b6560;--ln:#dde3d
  .mcn{grid-template-columns:1fr;gap:26px;padding-top:80px} .sc{padding:28px;height:62vh} .sc-n{left:28px}
 }
 @media(prefers-reduced-motion:reduce){body.rb .tower{animation:none}}
+
+/* v14: color fijo, panel completo, tarjetas */
+body{--rgb:#5a2fe0}
+body.rb .tower{animation:none}
+.mp{padding:100px 0 110px}
+.mp-h{font-size:clamp(2.8rem,7vw,6rem);line-height:.9;text-transform:uppercase;letter-spacing:.03em;margin:0 0 40px}
+.mp-g{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:stretch}
+.mp-l{font-size:clamp(1.2rem,2.2vw,1.7rem);line-height:1.35;max-width:34ch;margin:0 0 36px;font-weight:600}
+.mp-6{display:grid;grid-template-columns:1fr 1fr;gap:26px 36px}
+.mp-6 i{font-style:normal;font:900 .95rem/1 "Big Shoulders Display",Impact,"Arial Narrow";opacity:.6;display:block;margin-bottom:6px}
+.mp-6 b{font:900 1.45rem/1 "Big Shoulders Display",Impact,"Arial Narrow";text-transform:uppercase;display:block;margin-bottom:6px}
+.mp-6 p{margin:0;opacity:.85;font-size:.95rem}
+.mp-s{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px;padding-top:28px;border-top:1px solid rgba(255,255,255,.3)}
+.mp-s b{display:block;font:900 clamp(2rem,4vw,3rem)/1 "Big Shoulders Display",Impact,"Arial Narrow"}
+.mp-s span{opacity:.8;font-size:.9rem}
+.mp-f{margin:0;border-radius:26px;overflow:hidden;min-height:420px;box-shadow:0 30px 60px -20px rgba(0,0,0,.45)}
+.mp-f img{width:100%;height:100%;object-fit:cover;display:block}
+.sc{margin-bottom:6vh}
+.sc-c1{background:var(--rgb)}
+.sc-c2{background:#121214}
+.sc-list{position:absolute;top:80px;right:44px;left:44px;display:grid;gap:10px;max-width:520px;margin-left:auto}
+.sc-list div{display:flex;justify-content:space-between;gap:16px;padding:12px 18px;border-radius:14px;background:rgba(255,255,255,.14);font-weight:600}
+.sc-list b{font:900 1.3rem/1 "Big Shoulders Display",Impact,"Arial Narrow"}
+.sc-ic{position:absolute;top:60px;right:50px;width:min(220px,38%);height:auto;color:var(--rgb);opacity:.9}
+@media(max-width:760px){
+ .mp-g{grid-template-columns:1fr} .mp-6{grid-template-columns:1fr} .mp-f{min-height:300px} .mp-s{grid-template-columns:1fr 1fr 1fr}
+ .sc h3{font-size:clamp(1.9rem,9vw,3.4rem)} .sc-c1 .sc-list div:nth-child(n+3){display:none} .sc-list{top:70px;left:24px;right:24px} .sc-list div{padding:9px 12px;font-size:.85rem} .sc-ic{top:60px;right:24px;width:120px}
+}
 </style>
 </head>
 <body data-v="home">
@@ -654,39 +682,32 @@ body[data-v=pcs]{--bg:#f3f5f4;--sf:#ffffff;--tx:#0f1512;--mu:#5b6560;--ln:#dde3d
   <div class="mh-copy">
    <p class="mh-k">STELUZZ · Computadoras</p>
    <h2 class="mh-t">Arma<br>tu PC</h2>
-   <p class="sub">Armado, limpieza y cotización en Quito. Elige el color de tu PC y mira cómo cambia todo.</p>
-   <div class="dots" id="dots">
-     <button class="dot" style="--c:#0f7a4a" data-c="#0f7a4a" aria-label="Verde"></button>
-     <button class="dot" style="--c:#1d4ed8" data-c="#1d4ed8" aria-label="Azul"></button>
-     <button class="dot" style="--c:#6d28d9" data-c="#6d28d9" aria-label="Violeta"></button>
-     <button class="dot" style="--c:#db2777" data-c="#db2777" aria-label="Rosa"></button>
-     <button class="dot" style="--c:#ea580c" data-c="#ea580c" aria-label="Naranja"></button>
-     <button class="dot rbd" data-c="rb" aria-label="Arcoíris en las luces"></button>
-    </div>
+   <p class="sub">Armado, limpieza y cotización en Quito. Te ayudamos a elegir piezas, la armamos con cables ordenados y te la entregamos lista.</p>
    <div class="cta"><a class="btn p" href="#carta" data-scroll="carta">Ver la carta</a><a class="btn" href="https://wa.me/593984079515?text=Hola%20STELUZZ%2C%20quiero%20cotizar%20una%20computadora" target="_blank" rel="noopener">WhatsApp</a></div>
   </div>
   <div class="mh-art"><div class="mh-c"><svg class="mh-gem" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path d="M100 22 172 100 100 178 28 100Z"/><path d="M28 100H172M100 22 72 100 100 178M100 22 128 100 100 178"/></g></svg></div><svg class="tower big" viewBox="0 0 100 160" role="img" aria-label="Computadora con ventiladores de colores"><use href="#tw"/></svg></div>
  </div>
  <svg class="mh-w" viewBox="0 0 1440 170" preserveAspectRatio="none" aria-hidden="true"><path d="M0 150 C160 110 240 60 360 90 S560 150 720 100 S980 20 1120 70 S1340 140 1440 110"/><path d="M0 160 C200 130 300 100 420 120 S640 160 800 130 S1060 80 1200 110 S1380 150 1440 140" opacity=".5"/><path d="M0 120 C120 100 220 40 300 60 S420 110 520 90" opacity=".35"/></svg>
- <section class="mp"><div class="wrap mp-g">
-  <h2 class="mp-v">¿Qué es un buen armado?</h2>
-  <div>
-   <p class="mp-l">Una PC bien armada no es solo potencia: es que cada pieza funcione bien con las demás, que respire y que te dure años.</p>
-   <div class="mp-4">
-    <div><b>Piezas compatibles</b><p>Elegimos piezas que rinden juntas según tu presupuesto.</p></div>
-    <div><b>Cables ordenados</b><p>Un armado limpio se ve mejor y se enfría mejor.</p></div>
-    <div><b>Precio claro</b><p>Te decimos el total antes de empezar.</p></div>
-    <div><b>Probada antes de entregar</b><p>La encendemos y la probamos antes de que te la lleves.</p></div>
+ <section class="mp"><div class="wrap">
+  <h2 class="mp-h">¿Qué es un buen armado?</h2>
+  <div class="mp-g">
+   <div>
+    <p class="mp-l">Una PC bien armada no es solo potencia: es que cada pieza funcione bien con las demás, que respire y que te dure años.</p>
+    <div class="mp-6">
+     <div><i>01</i><b>Piezas compatibles</b><p>Elegimos piezas que rinden juntas según tu presupuesto.</p></div>
+     <div><i>02</i><b>Cables ordenados</b><p>Un armado limpio se ve mejor y se enfría mejor.</p></div>
+     <div><i>03</i><b>Buena ventilación</b><p>Ubicamos los ventiladores para que el aire circule bien.</p></div>
+     <div><i>04</i><b>Precio claro</b><p>Te decimos el total antes de empezar.</p></div>
+     <div><i>05</i><b>Probada antes de entregar</b><p>La encendemos y la probamos antes de que te la lleves.</p></div>
+     <div><i>06</i><b>Te explicamos todo</b><p>Cómo cuidarla y qué mejorar más adelante.</p></div>
+    </div>
+    <div class="mp-s"><div><b>Quito</b><span>atención local</span></div><div><b>Gratis</b><span>el diagnóstico</span></div><div><b>100%</b><span>a tu medida</span></div></div>
    </div>
+   <figure class="mp-f"><img src="img/pc-agua.jpg" alt="Interior de una PC con refrigeración líquida y luces" loading="lazy"></figure>
   </div>
- </div>
- <div class="wrap mp-row">
-  <figure><img src="img/pc-2.jpg" alt="PC para estudio" loading="lazy"><figcaption>Estudio</figcaption></figure>
-  <figure><img src="img/pc-1.jpg" alt="PC gamer" loading="lazy"><figcaption>Gamer</figcaption></figure>
-  <figure><img src="img/pc-3.jpg" alt="PC para diseño" loading="lazy"><figcaption>Diseño</figcaption></figure>
  </div></section>
  <section class="wrap mcn">
-  <img src="img/pc-3.jpg" alt="Interior de una computadora armada" loading="lazy">
+  <img src="img/pc-render1.jpg" alt="Computadora con ventiladores iluminados" loading="lazy">
   <div><h2 class="mcn-t">Concepto</h2><p class="sub">Primero te escuchamos: para qué la quieres y cuánto quieres invertir. Luego elegimos piezas compatibles, la armamos con cables ordenados y te la entregamos lista para usar.</p><p class="note">Fotos de referencia: Unsplash.</p></div>
  </section>
  <div class="wrap" id="carta">
@@ -696,7 +717,12 @@ body[data-v=pcs]{--bg:#f3f5f4;--sf:#ffffff;--tx:#0f1512;--mu:#5b6560;--ln:#dde3d
   <div class="pcgrid" id="pcgrid"></div>
   <p class="note">Precios referenciales. Las PCs armadas cambian de precio según las piezas del momento; te cotizamos exacto por WhatsApp.</p>
  </div>
- <section class="wrap scs"><h2 class="mcn-t">Lo que hacemos</h2><article class="sc" style="--i:0;background-image:linear-gradient(180deg,rgba(0,0,0,.05) 35%,rgba(0,0,0,.75)),url(img/pc-3.jpg)"><span class="sc-n">01</span><h3>Armado</h3><p>A tu medida, con cables ordenados y piezas que se llevan bien.</p></article><article class="sc" style="--i:1;background-image:linear-gradient(180deg,rgba(0,0,0,.05) 35%,rgba(0,0,0,.75)),url(img/pc-2.jpg)"><span class="sc-n">02</span><h3>Limpieza</h3><p>Polvo fuera y pasta térmica nueva: que tu PC respire otra vez.</p></article><article class="sc" style="--i:2;background-image:linear-gradient(180deg,rgba(0,0,0,.05) 35%,rgba(0,0,0,.75)),url(img/pc-1.jpg)"><span class="sc-n">03</span><h3>Cotización</h3><p>Te decimos el total antes de empezar. Sin sorpresas.</p></article><article class="sc" style="--i:3;background:var(--rgb)"><span class="sc-n">04</span><h3>Diagnóstico gratis</h3><p>Tráela y te decimos qué tiene y cuánto cuesta arreglarla.</p></article></section>
+ <section class="wrap scs"><h2 class="mcn-t">Lo que hacemos</h2>
+ <article class="sc" style="--i:0;background-image:linear-gradient(180deg,rgba(0,0,0,.05) 35%,rgba(0,0,0,.78)),url(img/pc-render2.jpg)"><span class="sc-n">01</span><h3>Armado</h3><p>A tu medida, con cables ordenados y piezas que se llevan bien.</p></article>
+ <article class="sc" style="--i:1;background-image:linear-gradient(180deg,rgba(0,0,0,.05) 35%,rgba(0,0,0,.78)),url(img/pc-ventiladores.jpg)"><span class="sc-n">02</span><h3>Limpieza</h3><p>Polvo fuera y pasta térmica nueva: que tu PC respire otra vez.</p></article>
+ <article class="sc sc-c1" style="--i:2"><span class="sc-n">03</span><div class="sc-list"><div><span>Limpieza completa</span><b>$15</b></div><div><span>Formateo e instalación</span><b>$15</b></div><div><span>Armado de PC</span><b>$30</b></div><div><span>PC Gamer</span><b>desde $850</b></div></div><h3>Cotización</h3><p>Te decimos el total antes de empezar. Sin sorpresas.</p></article>
+ <article class="sc sc-c2" style="--i:3"><span class="sc-n">04</span><svg class="sc-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M8 11h6M11 8v6"/></svg><h3>Diagnóstico gratis</h3><p>Tráela y te decimos qué tiene y cuánto cuesta arreglarla.</p></article>
+</section>
  <div class="wrap" style="padding-bottom:140px">
   <div class="build">
    <div class="bub">¿No sabes qué elegir? Dinos para qué la quieres y tu presupuesto.</div>
@@ -889,11 +915,6 @@ new ResizeObserver(fit).observe($('#dv2'));
   (function loop(){if(document.body.dataset.v==='web'&&!dvHover&&Date.now()-lastTouch>8000){const max=w.scrollHeight-w.clientHeight;if(wait>0)wait--;else{y+=dir*.6;if(y>=max){y=max;dir=-1;wait=90}if(y<=0){y=0;dir=1;wait=90}w.scrollTop=y}}else y=w.scrollTop;requestAnimationFrame(loop)})()})();
 paint();
 /* Colores RGB */
-$('#dots').addEventListener('click',e=>{
-  const d=e.target.closest('.dot');if(!d)return;
-  document.body.classList.toggle('rb',d.dataset.c==='rb');
-  if(d.dataset.c!=='rb')document.body.style.setProperty('--rgb',d.dataset.c);
-});
 /* Armador de PC */
 function idea(){
   const p=+$('#pr').value,u=$('#uso').value;$('#pv').textContent='$'+p;
@@ -954,9 +975,9 @@ const PCM={
   {n:'Armado de PC',pr:30,d:'Tú traes las piezas o te ayudamos a elegirlas. Cables ordenados.',ic:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg>'},
   {n:'Formateo e instalación',pr:15,d:'Sistema, controladores y programas básicos. Licencia no incluida.',ic:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M7 9l3 3-3 3M12 15h5"/></svg>'}],
  'PCs armadas':[
-  {n:'PC Estudio',pr:450,desde:1,d:'Para clases, trabajos y oficina. 16 GB de RAM y disco SSD.',img:'pc-2'},
-  {n:'PC Gamer',pr:850,desde:1,d:'Tarjeta de video para jugar fluido en Full HD, con luces RGB.',img:'pc-1'},
-  {n:'PC Diseño',pr:1200,desde:1,d:'Más memoria y potencia para editar fotos y video.',img:'pc-3'}],
+  {n:'PC Estudio',pr:450,desde:1,d:'Para clases, trabajos y oficina. 16 GB de RAM y disco SSD.',img:'pc-estudio'},
+  {n:'PC Gamer',pr:850,desde:1,d:'Tarjeta de video para jugar fluido en Full HD, con luces RGB.',img:'pc-gamer'},
+  {n:'PC Diseño',pr:1200,desde:1,d:'Más memoria y potencia para editar fotos y video.',img:'pc-diseno'}],
  'Mejoras':[
   {n:'Ampliar memoria RAM',pr:10,d:'Instalación. La memoria se cotiza aparte.',ic:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="9" rx="1"/><path d="M6 16v3M10 16v3M14 16v3M18 16v3M6 10h2M11 10h2M16 10h2"/></svg>'},
   {n:'Cambio a disco SSD',pr:20,d:'Instalación y paso de tus archivos. El disco se cotiza aparte.',ic:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="12" r="4"/><path d="M8 18h2"/></svg>'},
