@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>STELUZZ | Páginas web, computadoras y tarjetas NFC en Quito</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d0d0d'/%3E%3Cg fill='none' stroke='%23fff' stroke-width='4' stroke-linejoin='round'%3E%3Cpath d='M32 8 54 32 32 56 10 32Z'/%3E%3Cpath d='M10 32H54M32 8 23 32 32 56M32 8 41 32 32 56'/%3E%3C/g%3E%3C/svg%3E">
+<meta name="theme-color" content="#0d0d0d">
 <meta name="description" content="Páginas web con WhatsApp, armado de computadoras y tarjetas NFC para conseguir reseñas en Google. Quito, Ecuador.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -389,6 +391,83 @@ body[data-v=home] #bg{display:none}
  .lap{width:100%} .dph{width:30%;bottom:-6%;right:-1%} .dv2{margin-bottom:60px}
 }
 @media(prefers-reduced-motion:reduce){.ss-img,.ss-img img,.ss-name{animation:none}}
+
+/* Tiendas: arreglos */
+.ss-nav{display:flex;gap:34px;color:var(--sm);font-weight:600;font-size:15px}
+.ss-cart{background:none;border:0;color:var(--st);font-weight:700;font-size:15px;cursor:pointer}
+.ss-rb{background:var(--sa);color:var(--so);overflow:hidden;white-space:nowrap;font:800 14px "Instrument Sans";letter-spacing:.08em;text-transform:uppercase;padding:8px 0}
+.ss-rb span{display:inline-block;animation:mq 18s linear infinite}
+.ss{position:relative}
+.ss-sum{position:absolute;inset:0;background:rgba(0,0,0,.45);display:flex;justify-content:flex-end;z-index:5}
+.ss-sumc{width:420px;max-width:100%;background:var(--sb);padding:34px 30px;display:flex;flex-direction:column;gap:12px;animation:ssin .35s both}
+.ss-st{font:900 40px "Big Shoulders Display",Impact,"Arial Narrow";text-transform:uppercase}
+.ss-li{display:grid;grid-template-columns:1fr auto auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid color-mix(in srgb,var(--st) 15%,transparent)}
+.ss-li em{font-style:normal;color:var(--sm);font-size:13px}
+.ss-li button{background:none;border:0;color:var(--sm);font-size:22px;cursor:pointer}
+.ss-tot{display:flex;justify-content:space-between;font:900 30px "Big Shoulders Display",Impact,"Arial Narrow";margin:8px 0}
+.ss-send{width:100%}
+@container (max-width:520px){ .ss-n{padding:64px 18px 14px} .ss-nav{display:none} .ss-sumc{padding:70px 20px 24px} }
+/* Computadoras */
+#v-pcs{overflow-x:clip}
+.pch{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;min-height:78vh;padding-top:10px}
+.pch-k{font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;color:var(--rgb);margin:0 0 10px}
+.pch-t{font-size:clamp(3.6rem,11vw,9.5rem);line-height:.84;text-transform:uppercase;margin:0 0 .25em;text-shadow:0 0 40px color-mix(in srgb,var(--rgb) 45%,transparent)}
+.pch-art{position:relative;display:grid;place-items:center;min-height:460px}
+.pch-art .tower.big{height:min(460px,70vw);animation:fl 6s ease-in-out infinite}
+.stk{position:absolute;background:#fff;color:#0a0a12;font:900 1.4rem/1 "Big Shoulders Display",Impact,"Arial Narrow";text-transform:uppercase;padding:10px 16px;border-radius:999px;box-shadow:0 14px 30px rgba(0,0,0,.4);animation:stk 4s ease-in-out infinite}
+.stk.s1{top:12%;left:4%;transform:rotate(-8deg);background:var(--rgb)}
+.stk.s2{top:44%;right:0;transform:rotate(6deg);animation-delay:-1.3s}
+.stk.s3{bottom:10%;left:10%;transform:rotate(-4deg);animation-delay:-2.6s}
+@keyframes stk{50%{translate:0 -10px}}
+.rbn{position:relative;height:190px;margin:30px 0 60px}
+.rb{position:absolute;left:-5%;right:-5%;overflow:hidden;white-space:nowrap;padding:16px 0;font:900 clamp(1.6rem,3.4vw,2.6rem)/1 "Big Shoulders Display",Impact,"Arial Narrow";letter-spacing:.04em}
+.rb span{display:inline-block;animation:mq 26s linear infinite}
+.rb1{top:30px;transform:rotate(-3deg);background:var(--rgb);color:#0a0a12}
+.rb2{top:90px;transform:rotate(2.5deg);background:#f5f5f5;color:#0a0a12}
+.rb2 span{animation-direction:reverse}
+#pctabs{margin:22px 0 28px}
+.pcgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+.pcc{display:flex;flex-direction:column;background:#f5f5f5;color:#0a0a12;border-radius:24px;overflow:hidden;transition:transform .3s,box-shadow .3s;animation:up .5s both}
+.pcc:hover{transform:translateY(-6px);box-shadow:0 24px 50px -20px color-mix(in srgb,var(--rgb) 70%,transparent)}
+.pcc-ic{height:130px;display:grid;place-items:center;background:linear-gradient(135deg,color-mix(in srgb,var(--rgb) 35%,#fff),#fff)}
+.pcc-ic svg{width:56px;height:56px;color:#0a0a12}
+.pcc-im{height:190px;background-size:cover;background-position:center}
+.pcc-b{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+.pcc h3{font-size:1.7rem;text-transform:uppercase;margin:0 0 6px}
+.pcc p{color:#555;margin:0 0 16px;font-size:.95rem;flex:1}
+.pcc-f{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.pcc-f b{font:900 2rem/1 "Big Shoulders Display",Impact,"Arial Narrow"}
+.pcc-f small{font:600 .8rem "Instrument Sans";color:#666}
+.pcc-add{background:#0a0a12;color:#fff;border:0;border-radius:999px;padding:.7em 1.2em;font:700 .95rem "Instrument Sans";cursor:pointer}
+.pcc-add.ok{background:#25d366}
+.pcw{padding-top:100px}
+.pcw-g{display:grid;grid-template-columns:1fr auto 1fr;gap:30px;align-items:center;margin-top:30px}
+.pcw-c{display:grid;gap:18px}
+.pcw-i{padding:24px;border-radius:20px;border:1px solid var(--ln);background:var(--sf)}
+.pcw-i b{font:900 1.6rem/1 "Big Shoulders Display",Impact,"Arial Narrow";text-transform:uppercase;display:block;margin-bottom:8px}
+.pcw-i p{margin:0;color:var(--mu)}
+.pcw-m .tower{height:300px}
+.build{position:relative;margin-top:90px}
+.bub{position:absolute;top:-58px;right:24px;max-width:320px;background:#fff;color:#0a0a12;font-weight:700;padding:14px 18px;border-radius:18px 18px 4px 18px;box-shadow:0 14px 30px rgba(0,0,0,.35)}
+.pcart{position:fixed;right:22px;bottom:96px;z-index:42;display:flex;align-items:center;gap:10px;background:var(--rgb);color:#0a0a12;border:0;border-radius:999px;padding:14px 22px;font:800 1rem "Instrument Sans";cursor:pointer;box-shadow:0 18px 40px rgba(0,0,0,.5)}
+.pcart[hidden],.pcd[hidden]{display:none}
+.pcart i{font-style:normal;background:#0a0a12;color:#fff;border-radius:999px;padding:2px 9px}
+.pcart.bump{animation:bump .4s}
+@keyframes bump{40%{transform:scale(1.12)}}
+.pcd{position:fixed;inset:0;z-index:48;background:rgba(0,0,0,.6);display:flex;justify-content:flex-end}
+.pcd-c{width:min(440px,100%);height:100%;overflow:auto;background:#111118;padding:30px 26px;display:flex;flex-direction:column;gap:14px;animation:up .35s both}
+.pcd-h{display:flex;justify-content:space-between;align-items:center}
+.pcd-h b{font:900 2.4rem/1 "Big Shoulders Display",Impact,"Arial Narrow";text-transform:uppercase}
+.pcd-h button{background:none;border:0;color:var(--tx);font-size:2rem;cursor:pointer}
+.pcl{display:grid;grid-template-columns:1fr auto auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--ln)}
+.pcl em{font-style:normal;color:var(--mu);font-size:.85rem}
+.q{display:flex;align-items:center;gap:8px}
+.q button{width:30px;height:30px;border-radius:50%;border:1px solid var(--ln);background:none;color:var(--tx);cursor:pointer}
+.pcd-t{display:flex;justify-content:space-between;align-items:baseline;font:900 2rem/1 "Big Shoulders Display",Impact,"Arial Narrow";margin-top:6px}
+@media(max-width:760px){
+ .pch{grid-template-columns:1fr;min-height:0} .pch-art{min-height:360px} .pcw-g{grid-template-columns:1fr} .pcw-m{display:none}
+ .bub{position:static;margin-bottom:12px;max-width:none} .pcart{bottom:92px;right:14px}
+}
 </style>
 </head>
 <body data-v="home">
@@ -519,45 +598,59 @@ body[data-v=home] #bg{display:none}
 </div></section>
 
 <!-- PCS -->
-<section class="view" id="v-pcs"><div class="wrap pad">
- <a class="back" href="#home">Volver al inicio</a>
- <h2>Tu computadora, con tu luz</h2>
- <p class="sub">Elige un color y mira cómo cambia todo el ambiente.</p>
- <div class="dots" id="dots">
-  <button class="dot" style="--c:#ff2e88" data-c="#ff2e88" aria-label="Rosa"></button>
-  <button class="dot" style="--c:#19e3ff" data-c="#19e3ff" aria-label="Cian"></button>
-  <button class="dot" style="--c:#3dff9a" data-c="#3dff9a" aria-label="Verde"></button>
-  <button class="dot" style="--c:#8a5cff" data-c="#8a5cff" aria-label="Violeta"></button>
-  <button class="dot" style="--c:#ff7a2e" data-c="#ff7a2e" aria-label="Naranja"></button>
-  <button class="dot rbd" data-c="rb" aria-label="Arcoíris"></button>
+<section class="view" id="v-pcs"><div class="pcx">
+ <div class="wrap" style="padding-top:44px"><a class="back" href="#home">Volver al inicio</a></div>
+ <div class="wrap pch">
+  <div class="pch-copy">
+   <p class="pch-k">Armado · Limpieza · Cotización en Quito</p>
+   <h2 class="pch-t">Tu PC,<br>a tu<br>manera</h2>
+   <p class="sub">Elige el color de las luces y mira cómo cambia todo:</p>
+   <div class="dots" id="dots">
+    <button class="dot" style="--c:#ff2e88" data-c="#ff2e88" aria-label="Rosa"></button>
+    <button class="dot" style="--c:#19e3ff" data-c="#19e3ff" aria-label="Cian"></button>
+    <button class="dot" style="--c:#3dff9a" data-c="#3dff9a" aria-label="Verde"></button>
+    <button class="dot" style="--c:#8a5cff" data-c="#8a5cff" aria-label="Violeta"></button>
+    <button class="dot" style="--c:#ff7a2e" data-c="#ff7a2e" aria-label="Naranja"></button>
+    <button class="dot rbd" data-c="rb" aria-label="Arcoíris"></button>
+   </div>
+   <div class="cta"><a class="btn p" href="#carta" data-scroll="carta">Ver la carta</a></div>
+  </div>
+  <div class="pch-art">
+   <svg class="tower big" viewBox="0 0 100 160" role="img" aria-label="Computadora con ventiladores RGB"><use href="#tw"/></svg>
+   <span class="stk s1">¡RGB!</span><span class="stk s2">¡Rápida!</span><span class="stk s3">¡Silenciosa!</span>
+  </div>
  </div>
- <div class="towerbig"><svg class="tower big" viewBox="0 0 100 160" role="img" aria-label="Computadora con ventiladores RGB"><use href="#tw"/></svg></div>
- <div class="strips">
-  <div class="strip" tabindex="0" style="--g:#ff2e88;background-image:linear-gradient(180deg,rgba(0,0,0,.05) 30%,rgba(0,0,0,.88)),url(img/pc-3.jpg);background-size:cover;background-position:45% 50%"><h3>Armado</h3><p>A tu medida, para jugar, estudiar o trabajar. Tú eliges el estilo y la luz.</p></div>
-  <div class="strip" tabindex="0" style="--g:#19e3ff;background-image:linear-gradient(180deg,rgba(0,0,0,.05) 30%,rgba(0,0,0,.88)),url(img/pc-2.jpg);background-size:cover;background-position:40% 45%"><h3>Limpieza</h3><p>Mantenimiento para que tu computadora siga rápida y fresca.</p></div>
-  <div class="strip" tabindex="0" style="--g:#8a5cff;background-image:linear-gradient(180deg,rgba(0,0,0,.05) 30%,rgba(0,0,0,.88)),url(img/pc-1.jpg);background-size:cover;background-position:45% 50%"><h3>Cotización</h3><p>Dinos tu presupuesto y te armamos la lista de piezas, sin costo.</p></div>
+ <div class="rbn" aria-hidden="true">
+  <div class="rb rb1"><span>ARMADO · LIMPIEZA · GAMING · ESTUDIO · DISEÑO · DIAGNÓSTICO GRATIS · ARMADO · LIMPIEZA · GAMING · ESTUDIO · DISEÑO · DIAGNÓSTICO GRATIS · </span></div>
+  <div class="rb rb2"><span>TU PC CON TU LUZ · CABLES ORDENADOS · PRECIO CLARO · TU PC CON TU LUZ · CABLES ORDENADOS · PRECIO CLARO · </span></div>
  </div>
- <div class="build">
-  <h3>Arma tu idea de PC</h3>
-  <label>¿Para qué la quieres?<select id="uso"><option>Jugar</option><option>Estudiar</option><option>Diseñar y editar</option><option>Oficina</option></select></label>
-  <label>Presupuesto: <b id="pv">$800</b><input type="range" id="pr" min="300" max="2000" step="50" value="800"></label>
-  <div class="res" id="res"></div>
-  <button class="btn p" id="pq" type="button">Cotizar esta idea por WhatsApp</button>
+ <div class="wrap" id="carta">
+  <h2>Nuestra carta</h2>
+  <p class="sub">Agrega lo que necesitas y envíanos tu pedido por WhatsApp con el total. Te confirmamos el precio final antes de empezar.</p>
+  <div class="tabs" id="pctabs"></div>
+  <div class="pcgrid" id="pcgrid"></div>
+  <p class="note">Precios referenciales. Las PCs armadas cambian de precio según las piezas del momento; te cotizamos exacto por WhatsApp. Fotos de PCs: Unsplash.</p>
  </div>
-
- <h2 class="mt">¿Para qué la vas a usar?</h2>
- <div class="feats">
-  <div class="feat rv"><h3>Gaming</h3><p>Buena tarjeta de video, buena refrigeración y luces a tu gusto para jugar fluido.</p></div>
-  <div class="feat rv"><h3>Estudio</h3><p>Rápida para clases en línea, trabajos y programas de la universidad, sin gastar de más.</p></div>
-  <div class="feat rv"><h3>Diseño y edición</h3><p>Más memoria y un buen procesador para editar fotos y videos sin esperas.</p></div>
-  <div class="feat rv"><h3>Oficina y negocio</h3><p>Equipos estables y silenciosos para trabajar todo el día.</p></div>
+ <div class="wrap pcw">
+  <h2>¿Por qué con nosotros?</h2>
+  <div class="pcw-g">
+   <div class="pcw-c"><div class="pcw-i rv"><b>Piezas que se llevan bien</b><p>Te ayudamos a elegir piezas compatibles que rinden según tu presupuesto.</p></div><div class="pcw-i rv"><b>Cables ordenados</b><p>Un armado limpio se ve mejor y respira mejor.</p></div></div>
+   <div class="pcw-m"><svg class="tower" viewBox="0 0 100 160" aria-hidden="true"><use href="#tw"/></svg></div>
+   <div class="pcw-c"><div class="pcw-i rv"><b>Precio claro</b><p>Te decimos el total antes de empezar, sin sorpresas.</p></div><div class="pcw-i rv"><b>Probada antes de entregar</b><p>La encendemos y la probamos antes de que te la lleves.</p></div></div>
+  </div>
  </div>
- <h2 class="mt">Qué incluye</h2>
- <div class="feats">
-  <div class="feat rv"><h3>Asesoría de piezas</h3><p>Te ayudamos a elegir piezas compatibles según tu uso y tu presupuesto.</p></div>
-  <div class="feat rv"><h3>Armado ordenado</h3><p>Montaje con cables organizados para que se vea limpio y respire mejor.</p></div>
-  <div class="feat rv"><h3>Limpieza a fondo</h3><p>Quitamos el polvo de ventiladores y componentes para que no se caliente.</p></div>
+ <div class="wrap" style="padding-bottom:140px">
+  <div class="build">
+   <div class="bub">¿No sabes qué elegir? Dinos para qué la quieres y tu presupuesto.</div>
+   <h3>Arma tu idea de PC</h3>
+   <label>¿Para qué la quieres?<select id="uso"><option>Jugar</option><option>Estudiar</option><option>Diseñar y editar</option><option>Oficina</option></select></label>
+   <label>Presupuesto: <b id="pv">$800</b><input type="range" id="pr" min="300" max="2000" step="50" value="800"></label>
+   <div class="res" id="res"></div>
+   <button class="btn p" id="pq" type="button">Cotizar esta idea por WhatsApp</button>
+  </div>
  </div>
+ <button type="button" class="pcart" id="pcart" hidden>Tu pedido <i id="pcn">0</i> <b id="pct">$0</b></button>
+ <div class="pcd" id="pcd" hidden><div class="pcd-c"><div class="pcd-h"><b>Tu pedido</b><button type="button" id="pcx" aria-label="Cerrar">×</button></div><div id="pcl"></div><div class="pcd-t"><span>Total referencial</span><b id="pctt">$0</b></div><button type="button" class="btn p" id="pcs">Enviar pedido por WhatsApp</button><p class="note">Te respondemos con el precio final y el tiempo de entrega.</p></div></div>
 </div></section>
 
 <!-- NFC -->
@@ -685,36 +778,37 @@ const STORES={
   {n:'Hoodie Essential',pr:38,img:'moda-hoodie',d:'Algodón pesado y corte relajado.',o:['S','M','L','XL']},
   {n:'Camiseta Básica',pr:16,img:'moda-camiseta',d:'Suave, fresca y de corte clásico.',o:['S','M','L','XL']},
   {n:'Tenis Court',pr:55,img:'moda-tenis',d:'Blancos, cómodos y para todo el día.',o:['38','39','40','41','42']}]},
- 'Comida':{b:'BRASA',tag:'Comida casera a la brasa',th:['#f6efe6','#2a1608','#8a6a52','#d9480f','#ffffff','#ecdcc8'],opt:'Tamaño',p:[
+ 'Comida':{b:'BRASA',rb:'Pide por WhatsApp · Delivery en Quito norte · Recién hecho · ',tag:'Comida casera a la brasa',th:['#f6efe6','#2a1608','#8a6a52','#d9480f','#ffffff','#ecdcc8'],opt:'Tamaño',p:[
   {n:'Pizza de la casa',pr:12,img:'comida-pizza',d:'Pepperoni, pollo y vegetales.',o:['Mediana','Familiar']},
   {n:'Bowl de camote',pr:9,img:'comida-bowl',d:'Camote al horno, fréjol y guacamole.',o:['Normal','Grande']},
   {n:'Papas cargadas',pr:7,img:'comida-papas',d:'Con crema, pico de gallo y limón.',o:['Normal','Para compartir']}]},
  'Tecnología':{b:'PULSO',tag:'Tecnología que se siente',th:['#f4f4f6','#0b0b0c','#6e6e73','#0b0b0c','#ffffff','#e6e6ea'],opt:'Color',p:[
-  {n:'Audífonos Studio',pr:189,img:'tec-audifonos-blanco',d:'Cancelación de ruido y 20 horas de batería.',o:['Plata','Negro']},
-  {n:'Studio Negro',pr:189,img:'tec-audifonos-negro',d:'El mismo sonido, en negro mate.',o:['Negro']},
-  {n:'Lente 50 mm',pr:240,img:'tec-lente',d:'Ideal para retratos y fotos de producto.',o:['Montura A','Montura B']}]},
+  {n:'Audífonos Studio',pr:189,img:'tec-audifonos-blanco',ol:'Color',d:'Cancelación de ruido y 20 horas de batería.',o:['Plata','Negro']},
+  {n:'Studio Negro',pr:189,img:'tec-audifonos-negro',d:'El mismo sonido, en negro mate.',o:['Negro']}]},
  'Ferretería':{b:'TALLER ANDINO',tag:'Herramientas para trabajar en serio',th:['#18191b','#f2f2f2','#9a9ca1','#ff7a2e','#111111','#26272a'],opt:'Kit',p:[
   {n:'Taladro inalámbrico',pr:79,img:'ferre-taladro',d:'Motor sin escobillas y batería de larga duración.',o:['Solo','Con 2 baterías']},
   {n:'Juego de puntas',pr:12,img:'ferre-puntas',d:'8 puntas de acero para todo uso.',o:['8 piezas']}]},
- 'Juguetes':{b:'MUNDO JUGUETE',tag:'Juguetes que hacen pensar',th:['#fdf3ea','#2b2b5c','#7a7aa0','#ff5a5f','#ffffff','#f4e1d0'],opt:'Edad',p:[
+ 'Juguetes':{b:'MUNDO JUGUETE',rb:'Envíos a todo Ecuador · Juguetes que hacen pensar · ',tag:'Juguetes que hacen pensar',th:['#fdf3ea','#2b2b5c','#7a7aa0','#ff5a5f','#ffffff','#f4e1d0'],opt:'Edad',p:[
   {n:'Set magnético 64',pr:25,img:'juguetes-bloques',d:'Construye figuras con piezas imantadas.',o:['3+ años','6+ años']},
   {n:'Set inicial 32',pr:15,img:'juguetes-piezas',d:'Para empezar a crear y jugar.',o:['3+ años']}]}};
-const SS={k:'Moda',i:0,o:0,cart:0};
+const SS={k:'Moda',i:0,o:0,cart:[],open:false};
 function storeHTML(){
   const S=STORES[SS.k],p=S.p[SS.i],t=S.th;
   return `<div class="ss" style="--sb:${t[0]};--st:${t[1]};--sm:${t[2]};--sa:${t[3]};--so:${t[4]};--sc:${t[5]}">
-  <header class="ss-n"><b class="ss-b">${S.b}</b><nav><span>Tienda</span><span>Nosotros</span><span>Contacto</span></nav><span class="ss-cart">Carrito<i>${SS.cart}</i></span></header>
+  ${S.rb?`<div class="ss-rb"><span>${S.rb.repeat(4)}</span></div>`:''}
+  <div class="ss-n"><b class="ss-b">${S.b}</b><div class="ss-nav"><span>Tienda</span><span>Nosotros</span><span>Contacto</span></div><button type="button" class="ss-cart" data-cart>Tu pedido<i>${SS.cart.length}</i></button></div>
   <section class="ss-h"><div class="ss-t"><p class="ss-k">${S.tag}</p><h4 class="ss-name">${p.n}</h4><p class="ss-d">${p.d}</p>
-   <div class="ss-o"><span class="ss-ol">${S.opt}</span>${p.o.map((o,i)=>`<button type="button" class="ss-chip${i===SS.o?' on':''}" data-o="${i}">${o}</button>`).join('')}</div>
+   <div class="ss-o"><span class="ss-ol">${p.ol||S.opt}</span>${p.o.map((o,i)=>`<button type="button" class="ss-chip${i===SS.o?' on':''}" data-o="${i}">${o}</button>`).join('')}</div>
    <div class="ss-pr">$${p.pr}</div>
    <div class="ss-btns"><button type="button" class="ss-wa" data-ped>Pedir por WhatsApp</button><button type="button" class="ss-add" data-add>Agregar</button></div></div>
    <div class="ss-img"><img src="img/${p.img}.jpg" alt="${p.n}"></div></section>
   <section class="ss-row"><p class="ss-rt">Elige tu favorito</p><div class="ss-tiles">${S.p.map((q,i)=>`<button type="button" class="ss-tile${i===SS.i?' on':''}" data-p="${i}"><img src="img/${q.img}.jpg" alt=""><span>${q.n}<b>$${q.pr}</b></span></button>`).join('')}</div></section>
-  <footer class="ss-f">${S.b} · Quito · Página de ejemplo hecha por STELUZZ</footer></div>`}
+  <div class="ss-f">${S.b} · Quito · Página de ejemplo hecha por STELUZZ</div>
+  ${SS.open?`<div class="ss-sum"><div class="ss-sumc"><b class="ss-st">Tu pedido</b>${SS.cart.length?SS.cart.map((c,i)=>`<div class="ss-li"><span>${c.n} <em>${c.o}</em></span><b>$${c.pr}</b><button type="button" data-rm="${i}" aria-label="Quitar">×</button></div>`).join('')+`<div class="ss-tot"><span>Total</span><b>$${SS.cart.reduce((s,c)=>s+c.pr,0)}</b></div><button type="button" class="ss-wa ss-send" data-send>Enviar pedido por WhatsApp</button>`:'<p class="ss-d">Todavía no agregas productos.</p>'}<button type="button" class="ss-add" data-close>Seguir viendo</button></div></div>`:''}</div>`}
 function paint(){const x=storeHTML();$('#sL').innerHTML=x;$('#sP').innerHTML=x;document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('on',b.textContent===SS.k))}
 function dvToast(m){const t=$('#dvt');t.textContent=m;t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('on'),2600)}
 $('#tabs').innerHTML=Object.keys(STORES).map(k=>`<button class="tab">${k}</button>`).join('');
-$('#tabs').addEventListener('click',e=>{if(e.target.classList.contains('tab')){SS.k=e.target.textContent;SS.i=0;SS.o=0;paint();lastTouch=Date.now()}});
+$('#tabs').addEventListener('click',e=>{if(e.target.classList.contains('tab')){SS.k=e.target.textContent;SS.i=0;SS.o=0;SS.cart=[];SS.open=false;paint();lastTouch=Date.now()}});
 let lastTouch=0,dvHover=false;
 $('#dv2').addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;lastTouch=Date.now();
@@ -722,10 +816,14 @@ $('#dv2').addEventListener('click',e=>{
   if(b.dataset.p!=null){SS.i=+b.dataset.p;SS.o=0;paint()}
   else if(b.dataset.o!=null){SS.o=+b.dataset.o;paint()}
   else if(b.hasAttribute('data-ped'))dvToast(`WhatsApp a ${S.b}: Hola, quiero ${p.n} (${p.o[SS.o]})`);
-  else if(b.hasAttribute('data-add')){SS.cart++;paint();dvToast(`${p.n} agregado al carrito`)}
+  else if(b.hasAttribute('data-add')){SS.cart.push({n:p.n,o:p.o[SS.o],pr:p.pr});paint();dvToast(`${p.n} agregado a tu pedido`)}
+  else if(b.hasAttribute('data-cart')){SS.open=true;paint()}
+  else if(b.hasAttribute('data-close')){SS.open=false;paint()}
+  else if(b.dataset.rm!=null){SS.cart.splice(+b.dataset.rm,1);paint()}
+  else if(b.hasAttribute('data-send')){const tot=SS.cart.reduce((s,c)=>s+c.pr,0);dvToast(`WhatsApp a ${S.b}: Hola, quiero ${SS.cart.map(c=>'1x '+c.n).join(', ')}. Total: $${tot}`);SS.cart=[];SS.open=false;setTimeout(paint,400)}
 });
 $('#dv2').addEventListener('mouseenter',()=>dvHover=true);$('#dv2').addEventListener('mouseleave',()=>dvHover=false);
-setInterval(()=>{if(document.body.dataset.v!=='web'||dvHover||Date.now()-lastTouch<8000)return;const n=STORES[SS.k].p.length;SS.i=(SS.i+1)%n;SS.o=0;paint()},3600);
+setInterval(()=>{if(document.body.dataset.v!=='web'||dvHover||SS.open||Date.now()-lastTouch<8000)return;const n=STORES[SS.k].p.length;SS.i=(SS.i+1)%n;SS.o=0;paint()},3600);
 function fit(){document.querySelectorAll('.ssw').forEach(w=>{const pa=w.parentElement,vw=+w.dataset.w,s=pa.clientWidth/vw;if(!s)return;w.style.width=vw+'px';w.style.height=(pa.clientHeight/s)+'px';w.style.transform=`scale(${s})`})}
 new ResizeObserver(fit).observe($('#dv2'));
 (()=>{const w=document.querySelector('.ssp');let y=0,dir=1,wait=0;
@@ -789,6 +887,39 @@ if(PROMO){let closed=false;try{closed=sessionStorage.getItem('pbar')==='0'}catch
   document.querySelectorAll('[data-psub]').forEach(e=>e.textContent='Pasa el mouse o toca una etiqueta para ver qué incluye.');
 }
 if(PROMO)document.querySelectorAll('[data-wa]').forEach(a=>a.href=WAURL('Hola STELUZZ, APERTURA. Quiero cotizar mi página.'));
+/* Carta de computadoras con pedido por WhatsApp */
+const PCM={
+ 'Servicios':[
+  {n:'Diagnóstico',pr:0,d:'Revisamos qué le pasa a tu PC y te decimos cuánto cuesta arreglarla.',ic:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M8 11h6M11 8v6"/></svg>'},
+  {n:'Limpieza completa',pr:15,d:'Polvo fuera de ventiladores y componentes para que no se caliente.',ic:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"/><path d="M12 10c0-4 1-7 4-7 2 0 3 2 2 4-1 1.5-3 2.5-6 3M14 12c4 0 7 1 7 4 0 2-2 3-4 2-1.5-1-2.5-3-3-6M12 14c0 4-1 7-4 7-2 0-3-2-2-4 1-1.5 3-2.5 6-3M10 12c-4 0-7-1-7-4 0-2 2-3 4-2 1.5 1 2.5 3 3 6"/></svg>'},
+  {n:'Cambio de pasta térmica',pr:10,d:'Tu procesador más fresco y silencioso.',ic:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg>'},
+  {n:'Armado de PC',pr:30,d:'Tú traes las piezas o te ayudamos a elegirlas. Cables ordenados.',ic:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg>'},
+  {n:'Formateo e instalación',pr:15,d:'Sistema, controladores y programas básicos. Licencia no incluida.',ic:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M7 9l3 3-3 3M12 15h5"/></svg>'}],
+ 'PCs armadas':[
+  {n:'PC Estudio',pr:450,desde:1,d:'Para clases, trabajos y oficina. 16 GB de RAM y disco SSD.',img:'pc-2'},
+  {n:'PC Gamer',pr:850,desde:1,d:'Tarjeta de video para jugar fluido en Full HD, con luces RGB.',img:'pc-1'},
+  {n:'PC Diseño',pr:1200,desde:1,d:'Más memoria y potencia para editar fotos y video.',img:'pc-3'}],
+ 'Mejoras':[
+  {n:'Ampliar memoria RAM',pr:10,d:'Instalación. La memoria se cotiza aparte.',ic:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="9" rx="1"/><path d="M6 16v3M10 16v3M14 16v3M18 16v3M6 10h2M11 10h2M16 10h2"/></svg>'},
+  {n:'Cambio a disco SSD',pr:20,d:'Instalación y paso de tus archivos. El disco se cotiza aparte.',ic:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="12" r="4"/><path d="M8 18h2"/></svg>'},
+  {n:'Ventiladores RGB',pr:15,d:'Instalación y configuración de luces. Los ventiladores se cotizan aparte.',ic:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"/><path d="M12 10c0-4 1-7 4-7 2 0 3 2 2 4-1 1.5-3 2.5-6 3M14 12c4 0 7 1 7 4 0 2-2 3-4 2-1.5-1-2.5-3-3-6M12 14c0 4-1 7-4 7-2 0-3-2-2-4 1-1.5 3-2.5 6-3M10 12c-4 0-7-1-7-4 0-2 2-3 4-2 1.5 1 2.5 3 3 6"/></svg>'}]};
+const PC={k:'Servicios',cart:[]};
+const money=n=>n===0?'Gratis':'$'+n.toLocaleString('es-EC');
+function pcPaint(){
+  $('#pctabs').innerHTML=Object.keys(PCM).map(k=>`<button class="tab${k===PC.k?' on':''}">${k}</button>`).join('');
+  $('#pcgrid').innerHTML=PCM[PC.k].map((p,i)=>`<article class="pcc${p.img?' ph':''}">${p.img?`<div class="pcc-im" style="background-image:url(img/${p.img}.jpg)"></div>`:`<div class="pcc-ic">${p.ic}</div>`}<div class="pcc-b"><h3>${p.n}</h3><p>${p.d}</p><div class="pcc-f"><b>${p.desde?'<small>desde</small> ':''}${money(p.pr)}</b><button type="button" class="pcc-add" data-i="${i}">Agregar</button></div></div></article>`).join('');
+  const n=PC.cart.reduce((s,c)=>s+c.q,0),t=PC.cart.reduce((s,c)=>s+c.q*c.pr,0);
+  $('#pcart').hidden=n===0;$('#pcn').textContent=n;$('#pct').textContent='$'+t.toLocaleString('es-EC');$('#pctt').textContent='$'+t.toLocaleString('es-EC');
+  $('#pcl').innerHTML=PC.cart.map((c,i)=>`<div class="pcl"><span>${c.n}${c.desde?' <em>(desde)</em>':''}</span><div class="q"><button type="button" data-q="${i}" data-d="-1" aria-label="Menos">−</button><b>${c.q}</b><button type="button" data-q="${i}" data-d="1" aria-label="Más">+</button></div><b>${money(c.q*c.pr)}</b></div>`).join('')||'<p class="note">Tu pedido está vacío.</p>';
+}
+$('#pctabs').addEventListener('click',e=>{if(e.target.classList.contains('tab')){PC.k=e.target.textContent;pcPaint()}});
+$('#pcgrid').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(!b)return;const p=PCM[PC.k][+b.dataset.i];const f=PC.cart.find(c=>c.n===p.n);f?f.q++:PC.cart.push({n:p.n,pr:p.pr,desde:p.desde,q:1});pcPaint();b.textContent='Agregado ✓';b.classList.add('ok');const ca=$('#pcart');ca.classList.remove('bump');void ca.offsetWidth;ca.classList.add('bump')});
+$('#pcart').onclick=()=>{$('#pcd').hidden=false};$('#pcx').onclick=()=>{$('#pcd').hidden=true};
+$('#pcd').addEventListener('click',e=>{if(e.target.id==='pcd')$('#pcd').hidden=true;const b=e.target.closest('[data-q]');if(!b)return;const c=PC.cart[+b.dataset.q];c.q+=+b.dataset.d;if(c.q<=0)PC.cart.splice(+b.dataset.q,1);pcPaint()});
+$('#pcs').onclick=()=>{const t=PC.cart.reduce((s,c)=>s+c.q*c.pr,0);const lines=PC.cart.map(c=>`- ${c.q}x ${c.n} (${c.desde?'desde ':''}${money(c.pr)})`).join('\n');
+  window.open(WA+encodeURIComponent(`Hola STELUZZ, quiero cotizar:\n${lines}\nTotal referencial: $${t}`),'_blank','noopener')};
+document.addEventListener('click',e=>{const a=e.target.closest('[data-scroll]');if(a){e.preventDefault();e.stopPropagation();$('#'+a.dataset.scroll).scrollIntoView({behavior:'smooth'})}},true);
+pcPaint();
 /* Formulario */
 $('#f').addEventListener('submit',e=>{
   e.preventDefault();const d=new FormData(e.target);
