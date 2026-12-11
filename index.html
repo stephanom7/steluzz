@@ -419,12 +419,6 @@ body[data-v=home] #bg{display:none}
 .stk.s2{top:44%;right:0;transform:rotate(6deg);animation-delay:-1.3s}
 .stk.s3{bottom:10%;left:10%;transform:rotate(-4deg);animation-delay:-2.6s}
 @keyframes stk{50%{translate:0 -10px}}
-.rbn{position:relative;height:190px;margin:30px 0 60px}
-.rb{position:absolute;left:-5%;right:-5%;overflow:hidden;white-space:nowrap;padding:16px 0;font:900 clamp(1.6rem,3.4vw,2.6rem)/1 "Big Shoulders Display",Impact,"Arial Narrow";letter-spacing:.04em}
-.rb span{display:inline-block;animation:mq 26s linear infinite}
-.rb1{top:30px;transform:rotate(-3deg);background:var(--rgb);color:#0a0a12}
-.rb2{top:90px;transform:rotate(2.5deg);background:#f5f5f5;color:#0a0a12}
-.rb2 span{animation-direction:reverse}
 #pctabs{margin:22px 0 28px}
 .pcgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
 .pcc{display:flex;flex-direction:column;background:#f5f5f5;color:#0a0a12;border-radius:24px;overflow:hidden;transition:transform .3s,box-shadow .3s;animation:up .5s both}
@@ -468,6 +462,62 @@ body[data-v=home] #bg{display:none}
  .pch{grid-template-columns:1fr;min-height:0} .pch-art{min-height:360px} .pcw-g{grid-template-columns:1fr} .pcw-m{display:none}
  .bub{position:static;margin-bottom:12px;max-width:none} .pcart{bottom:92px;right:14px}
 }
+
+/* Computadoras: estilo de un solo color + arreglo del trabado */
+body{--rgb:#0f7a4a}
+body.rb{animation:none}
+body[data-v=pcs]::before{display:none}
+body.rb .tower{animation:huerot 5s linear infinite}
+@keyframes huerot{to{filter:hue-rotate(360deg)}}
+body[data-v=pcs]{--bg:#f3f5f4;--sf:#ffffff;--tx:#0f1512;--mu:#5b6560;--ln:#dde3df;--ac:var(--rgb);--on:#ffffff}
+#v-pcs .tower{filter:none}
+.mh{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;min-height:72vh}
+.mh-k{font-weight:700;letter-spacing:.2em;text-transform:uppercase;font-size:.78rem;color:var(--rgb);margin:0 0 14px;transition:color .6s}
+.mh-t{font-size:clamp(4rem,12vw,10rem);line-height:.84;letter-spacing:.04em;text-transform:uppercase;margin:0 0 .2em;color:var(--rgb);transition:color .6s}
+.mh-art{position:relative;display:grid;place-items:center;min-height:480px}
+.mh-c{position:absolute;width:min(420px,78vw);aspect-ratio:1;border-radius:50%;background:var(--rgb);display:grid;place-items:center;right:0;transition:background .6s}
+.mh-gem{width:46%;opacity:.9}
+.mh-art .tower.big{position:relative;height:min(480px,74vw);margin-right:38%;animation:fl 6s ease-in-out infinite}
+.mh-w{display:block;width:100%;height:150px;margin-top:-40px}
+.mh-w path{fill:none;stroke:var(--rgb);stroke-width:2;transition:stroke .6s}
+.mp{background:var(--rgb);color:#fff;padding:110px 0 120px;transition:background .6s}
+.mp-g{display:grid;grid-template-columns:auto 1fr;gap:60px;align-items:start}
+.mp-v{writing-mode:vertical-rl;transform:rotate(180deg);font-size:clamp(2.8rem,6vw,5.2rem);line-height:.9;margin:0;text-transform:uppercase;letter-spacing:.04em}
+.mp-l{font-size:clamp(1.3rem,2.4vw,1.9rem);line-height:1.35;max-width:30ch;margin:0 0 40px;font-weight:600}
+.mp-4{display:grid;grid-template-columns:1fr 1fr;gap:28px 40px}
+.mp-4 b{font:900 1.6rem/1 "Big Shoulders Display",Impact,"Arial Narrow";text-transform:uppercase;display:block;margin-bottom:8px}
+.mp-4 p{margin:0;opacity:.85}
+.mp-row{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:70px}
+.mp-row figure{margin:0;border-radius:22px;overflow:hidden;position:relative;aspect-ratio:3/4;background:#000}
+.mp-row img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.mp-row figure:hover img{transform:scale(1.05)}
+.mp-row figcaption{position:absolute;left:18px;bottom:14px;font:900 2rem/1 "Big Shoulders Display",Impact,"Arial Narrow";text-transform:uppercase;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.5)}
+.mcn{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;padding-top:120px;padding-bottom:40px}
+.mcn img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:28px}
+.mcn-t{font-size:clamp(3rem,7vw,6rem);letter-spacing:.06em;text-transform:uppercase;color:var(--rgb);transition:color .6s}
+#carta{padding-top:80px}
+.pcc{background:#fff;border:1px solid var(--ln)}
+.pcc-ic{background:var(--rgb);transition:background .6s}
+.pcc-ic svg{color:#fff}
+.pcc-add{background:var(--rgb)}
+.pcc:hover{box-shadow:0 24px 50px -24px rgba(0,0,0,.35)}
+.scs{padding-top:110px}
+.sc{position:sticky;top:calc(84px + var(--i) * 26px);height:min(70vh,600px);border-radius:30px;margin-top:30px;margin-bottom:14vh;background-size:cover;background-position:center;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:44px;box-shadow:0 -18px 50px rgba(0,0,0,.2);transition:background-color .6s}
+.sc:last-child{margin-bottom:0}
+.sc-n{position:absolute;top:30px;left:44px;font:900 1.4rem/1 "Big Shoulders Display",Impact,"Arial Narrow";opacity:.8}
+.sc h3{font-size:clamp(3rem,8vw,7rem);line-height:.9;text-transform:uppercase;margin:0 0 10px;letter-spacing:.03em}
+.sc p{max-width:40ch;font-size:1.15rem;margin:0}
+.build{background:#fff;border-color:var(--ln)}
+.pcart{background:var(--rgb);color:#fff}
+.pcart i{background:#fff;color:#111}
+.pcd-c{background:#fff;color:#0f1512}
+@media(max-width:760px){
+ .mh{grid-template-columns:1fr;min-height:0} .mh-art{min-height:380px} .mh-c{width:min(300px,72vw)} .mh-art .tower.big{height:300px;margin-right:30%}
+ .mp-g{grid-template-columns:1fr} .mp-v{writing-mode:horizontal-tb;transform:none} .mp-4{grid-template-columns:1fr}
+ .mp-row{grid-template-columns:1fr 1fr 1fr;gap:10px} .mp-row figcaption{font-size:1.2rem;left:10px}
+ .mcn{grid-template-columns:1fr;gap:26px;padding-top:80px} .sc{padding:28px;height:62vh} .sc-n{left:28px}
+}
+@media(prefers-reduced-motion:reduce){body.rb .tower{animation:none}}
 </style>
 </head>
 <body data-v="home">
@@ -600,45 +650,53 @@ body[data-v=home] #bg{display:none}
 <!-- PCS -->
 <section class="view" id="v-pcs"><div class="pcx">
  <div class="wrap" style="padding-top:44px"><a class="back" href="#home">Volver al inicio</a></div>
- <div class="wrap pch">
-  <div class="pch-copy">
-   <p class="pch-k">Armado · Limpieza · Cotización en Quito</p>
-   <h2 class="pch-t">Tu PC,<br>a tu<br>manera</h2>
-   <p class="sub">Elige el color de las luces y mira cómo cambia todo:</p>
+ <div class="wrap mh">
+  <div class="mh-copy">
+   <p class="mh-k">STELUZZ · Computadoras</p>
+   <h2 class="mh-t">Arma<br>tu PC</h2>
+   <p class="sub">Armado, limpieza y cotización en Quito. Elige el color de tu PC y mira cómo cambia todo.</p>
    <div class="dots" id="dots">
-    <button class="dot" style="--c:#ff2e88" data-c="#ff2e88" aria-label="Rosa"></button>
-    <button class="dot" style="--c:#19e3ff" data-c="#19e3ff" aria-label="Cian"></button>
-    <button class="dot" style="--c:#3dff9a" data-c="#3dff9a" aria-label="Verde"></button>
-    <button class="dot" style="--c:#8a5cff" data-c="#8a5cff" aria-label="Violeta"></button>
-    <button class="dot" style="--c:#ff7a2e" data-c="#ff7a2e" aria-label="Naranja"></button>
-    <button class="dot rbd" data-c="rb" aria-label="Arcoíris"></button>
+     <button class="dot" style="--c:#0f7a4a" data-c="#0f7a4a" aria-label="Verde"></button>
+     <button class="dot" style="--c:#1d4ed8" data-c="#1d4ed8" aria-label="Azul"></button>
+     <button class="dot" style="--c:#6d28d9" data-c="#6d28d9" aria-label="Violeta"></button>
+     <button class="dot" style="--c:#db2777" data-c="#db2777" aria-label="Rosa"></button>
+     <button class="dot" style="--c:#ea580c" data-c="#ea580c" aria-label="Naranja"></button>
+     <button class="dot rbd" data-c="rb" aria-label="Arcoíris en las luces"></button>
+    </div>
+   <div class="cta"><a class="btn p" href="#carta" data-scroll="carta">Ver la carta</a><a class="btn" href="https://wa.me/593984079515?text=Hola%20STELUZZ%2C%20quiero%20cotizar%20una%20computadora" target="_blank" rel="noopener">WhatsApp</a></div>
+  </div>
+  <div class="mh-art"><div class="mh-c"><svg class="mh-gem" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path d="M100 22 172 100 100 178 28 100Z"/><path d="M28 100H172M100 22 72 100 100 178M100 22 128 100 100 178"/></g></svg></div><svg class="tower big" viewBox="0 0 100 160" role="img" aria-label="Computadora con ventiladores de colores"><use href="#tw"/></svg></div>
+ </div>
+ <svg class="mh-w" viewBox="0 0 1440 170" preserveAspectRatio="none" aria-hidden="true"><path d="M0 150 C160 110 240 60 360 90 S560 150 720 100 S980 20 1120 70 S1340 140 1440 110"/><path d="M0 160 C200 130 300 100 420 120 S640 160 800 130 S1060 80 1200 110 S1380 150 1440 140" opacity=".5"/><path d="M0 120 C120 100 220 40 300 60 S420 110 520 90" opacity=".35"/></svg>
+ <section class="mp"><div class="wrap mp-g">
+  <h2 class="mp-v">¿Qué es un buen armado?</h2>
+  <div>
+   <p class="mp-l">Una PC bien armada no es solo potencia: es que cada pieza funcione bien con las demás, que respire y que te dure años.</p>
+   <div class="mp-4">
+    <div><b>Piezas compatibles</b><p>Elegimos piezas que rinden juntas según tu presupuesto.</p></div>
+    <div><b>Cables ordenados</b><p>Un armado limpio se ve mejor y se enfría mejor.</p></div>
+    <div><b>Precio claro</b><p>Te decimos el total antes de empezar.</p></div>
+    <div><b>Probada antes de entregar</b><p>La encendemos y la probamos antes de que te la lleves.</p></div>
    </div>
-   <div class="cta"><a class="btn p" href="#carta" data-scroll="carta">Ver la carta</a></div>
-  </div>
-  <div class="pch-art">
-   <svg class="tower big" viewBox="0 0 100 160" role="img" aria-label="Computadora con ventiladores RGB"><use href="#tw"/></svg>
-   <span class="stk s1">¡RGB!</span><span class="stk s2">¡Rápida!</span><span class="stk s3">¡Silenciosa!</span>
   </div>
  </div>
- <div class="rbn" aria-hidden="true">
-  <div class="rb rb1"><span>ARMADO · LIMPIEZA · GAMING · ESTUDIO · DISEÑO · DIAGNÓSTICO GRATIS · ARMADO · LIMPIEZA · GAMING · ESTUDIO · DISEÑO · DIAGNÓSTICO GRATIS · </span></div>
-  <div class="rb rb2"><span>TU PC CON TU LUZ · CABLES ORDENADOS · PRECIO CLARO · TU PC CON TU LUZ · CABLES ORDENADOS · PRECIO CLARO · </span></div>
- </div>
+ <div class="wrap mp-row">
+  <figure><img src="img/pc-2.jpg" alt="PC para estudio" loading="lazy"><figcaption>Estudio</figcaption></figure>
+  <figure><img src="img/pc-1.jpg" alt="PC gamer" loading="lazy"><figcaption>Gamer</figcaption></figure>
+  <figure><img src="img/pc-3.jpg" alt="PC para diseño" loading="lazy"><figcaption>Diseño</figcaption></figure>
+ </div></section>
+ <section class="wrap mcn">
+  <img src="img/pc-3.jpg" alt="Interior de una computadora armada" loading="lazy">
+  <div><h2 class="mcn-t">Concepto</h2><p class="sub">Primero te escuchamos: para qué la quieres y cuánto quieres invertir. Luego elegimos piezas compatibles, la armamos con cables ordenados y te la entregamos lista para usar.</p><p class="note">Fotos de referencia: Unsplash.</p></div>
+ </section>
  <div class="wrap" id="carta">
-  <h2>Nuestra carta</h2>
+  <h2 class="mcn-t">Menú</h2>
   <p class="sub">Agrega lo que necesitas y envíanos tu pedido por WhatsApp con el total. Te confirmamos el precio final antes de empezar.</p>
   <div class="tabs" id="pctabs"></div>
   <div class="pcgrid" id="pcgrid"></div>
-  <p class="note">Precios referenciales. Las PCs armadas cambian de precio según las piezas del momento; te cotizamos exacto por WhatsApp. Fotos de PCs: Unsplash.</p>
+  <p class="note">Precios referenciales. Las PCs armadas cambian de precio según las piezas del momento; te cotizamos exacto por WhatsApp.</p>
  </div>
- <div class="wrap pcw">
-  <h2>¿Por qué con nosotros?</h2>
-  <div class="pcw-g">
-   <div class="pcw-c"><div class="pcw-i rv"><b>Piezas que se llevan bien</b><p>Te ayudamos a elegir piezas compatibles que rinden según tu presupuesto.</p></div><div class="pcw-i rv"><b>Cables ordenados</b><p>Un armado limpio se ve mejor y respira mejor.</p></div></div>
-   <div class="pcw-m"><svg class="tower" viewBox="0 0 100 160" aria-hidden="true"><use href="#tw"/></svg></div>
-   <div class="pcw-c"><div class="pcw-i rv"><b>Precio claro</b><p>Te decimos el total antes de empezar, sin sorpresas.</p></div><div class="pcw-i rv"><b>Probada antes de entregar</b><p>La encendemos y la probamos antes de que te la lleves.</p></div></div>
-  </div>
- </div>
+ <section class="wrap scs"><h2 class="mcn-t">Lo que hacemos</h2><article class="sc" style="--i:0;background-image:linear-gradient(180deg,rgba(0,0,0,.05) 35%,rgba(0,0,0,.75)),url(img/pc-3.jpg)"><span class="sc-n">01</span><h3>Armado</h3><p>A tu medida, con cables ordenados y piezas que se llevan bien.</p></article><article class="sc" style="--i:1;background-image:linear-gradient(180deg,rgba(0,0,0,.05) 35%,rgba(0,0,0,.75)),url(img/pc-2.jpg)"><span class="sc-n">02</span><h3>Limpieza</h3><p>Polvo fuera y pasta térmica nueva: que tu PC respire otra vez.</p></article><article class="sc" style="--i:2;background-image:linear-gradient(180deg,rgba(0,0,0,.05) 35%,rgba(0,0,0,.75)),url(img/pc-1.jpg)"><span class="sc-n">03</span><h3>Cotización</h3><p>Te decimos el total antes de empezar. Sin sorpresas.</p></article><article class="sc" style="--i:3;background:var(--rgb)"><span class="sc-n">04</span><h3>Diagnóstico gratis</h3><p>Tráela y te decimos qué tiene y cuánto cuesta arreglarla.</p></article></section>
  <div class="wrap" style="padding-bottom:140px">
   <div class="build">
    <div class="bub">¿No sabes qué elegir? Dinos para qué la quieres y tu presupuesto.</div>
@@ -718,7 +776,7 @@ body[data-v=home] #bg{display:none}
 <script>
 const $=s=>document.querySelector(s),WA='https://wa.me/593984079515?text=';
 /* Rutas y portal */
-const V=['web','pcs','nfc'],P=$('#portal'),BG={web:'#0a0a0a',pcs:'#0a0a12',nfc:'#f2f5ff',home:'#eeebe5'};
+const V=['web','pcs','nfc'],P=$('#portal'),BG={web:'#0a0a0a',pcs:'#f3f5f4',nfc:'#f2f5ff',home:'#eeebe5'};
 function route(){
   const h=location.hash.slice(1);
   if(h==='contacto'){$('#'+h).scrollIntoView();return}
