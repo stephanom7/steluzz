@@ -504,6 +504,64 @@ button{font-family:inherit}
 ::-webkit-scrollbar-thumb:hover{background:var(--sbh);border:2px solid transparent;background-clip:padding-box}
 ::-webkit-scrollbar-corner{background:transparent}
 .pcd-c,.ss-sumc{scrollbar-width:thin}
+
+/* v17: cotizador + entrega */
+.pnote{color:var(--mu);margin:26px 0 0;max-width:62ch;font-size:1rem}
+.pnote b{color:var(--tx)}
+.pnote a{color:var(--tx);font-weight:700;text-underline-offset:3px}
+.cot{margin-top:110px;scroll-margin-top:70px}
+.cot-h{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:34px}
+.cot-h h2{margin:0;font-size:clamp(2.6rem,6vw,4.6rem);line-height:.9;text-transform:uppercase}
+.cot-h .sub{max-width:44ch}
+.cot-g{display:grid;grid-template-columns:1fr 340px;gap:28px;align-items:start}
+.cot-l{display:block;font-weight:700;margin:0 0 12px;font-size:1rem}
+.cot-l:not(:first-child){margin-top:30px}
+.cot-b{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.cot-b button{display:flex;flex-direction:column;gap:6px;text-align:left;padding:16px 14px;border-radius:16px;border:1px solid var(--ln);background:var(--sf);color:var(--tx);font:inherit;cursor:pointer;transition:transform .16s var(--eo),border-color .2s,background-color .2s}
+.cot-b button b{font:900 1.35rem/1 "Big Shoulders Display",Impact,"Arial Narrow",sans-serif;text-transform:uppercase}
+.cot-b button span{color:var(--mu);font-size:.875rem;line-height:1.35;flex:1}
+.cot-b button em{font-style:normal;font-weight:800}
+.cot-b button.on{background:#f5f5f5;color:#0a0a0a;border-color:#f5f5f5}
+.cot-b button.on span{color:#555}
+.cot-x{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--ln);border:1px solid var(--ln);border-radius:16px;overflow:hidden}
+.cx{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:12px;padding:12px 14px;background:var(--bg);transition:background-color .2s}
+.cx.on{background:var(--sf)}
+.cx-n{font-weight:600;font-size:.95rem}
+.cx-p{color:var(--mu);font-size:.875rem;white-space:nowrap}
+.cx-t{border:1px solid var(--ln);background:none;color:var(--tx);border-radius:999px;padding:.45em .95em;font:700 .875rem "Instrument Sans",sans-serif;cursor:pointer;min-width:92px;transition:transform .16s var(--eo),background-color .2s,color .2s}
+.cx-t[aria-pressed=true]{background:#3fbf4f;border-color:#3fbf4f;color:#05200b}
+.cx-t:disabled{cursor:default}
+.cx-q{display:flex;align-items:center;gap:4px;border:1px solid var(--ln);border-radius:999px;padding:2px}
+.cx-q button{width:32px;height:32px;border-radius:50%;border:0;background:none;color:var(--tx);font:700 1.1rem/1 "Instrument Sans",sans-serif;cursor:pointer;transition:transform .16s var(--eo)}
+.cx-q output{min-width:20px;text-align:center;font-weight:700}
+.cot-b button:active,.cx-t:active,.cx-q button:active{transform:scale(.97)}
+.cot textarea{width:100%;box-sizing:border-box;background:var(--sf);color:var(--tx);border:1px solid var(--ln);border-radius:16px;padding:14px;font:1rem/1.5 "Instrument Sans",sans-serif;resize:vertical}
+.cot textarea::placeholder{color:#777}
+.cot-r{position:sticky;top:84px;background:#f5f5f5;color:#0a0a0a;border-radius:22px;padding:26px}
+.cot-k{margin:0;font-weight:700;color:#555}
+.cot-p{margin:4px 0 14px;font:900 clamp(3.4rem,6vw,4.6rem)/1 "Big Shoulders Display",Impact,"Arial Narrow",sans-serif}
+.cot-s{list-style:none;margin:0 0 20px;padding:14px 0 0;border-top:1px solid #ddd;display:grid;gap:8px;font-size:.95rem;color:#333}
+.cot-go{display:block;text-align:center}
+.cot-n{margin:14px 0 0;font-size:.875rem;color:#666}
+.ent{margin-top:120px;display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.ent-h{position:sticky;top:90px}
+.ent-h h2{margin:0 0 16px;font-size:clamp(2.6rem,6vw,4.6rem);line-height:.9;text-transform:uppercase}
+.ent-t{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:34px;padding-top:24px;border-top:1px solid var(--ln)}
+.ent-t b{display:block;font:900 clamp(1.8rem,3.4vw,2.4rem)/1 "Big Shoulders Display",Impact,"Arial Narrow",sans-serif;text-transform:uppercase}
+.ent-t span{color:var(--mu);font-size:.95rem}
+.ent-l{list-style:none;margin:0;padding:0;border-top:1px solid var(--ln)}
+.ent-l li{display:grid;grid-template-columns:28px 1fr;gap:16px;padding:24px 0;border-bottom:1px solid var(--ln)}
+.ent-l .ck{width:24px;height:24px;color:#3fbf4f;margin-top:2px}
+.ent-l b{display:block;font:900 1.6rem/1 "Big Shoulders Display",Impact,"Arial Narrow",sans-serif;text-transform:uppercase;margin-bottom:8px}
+.ent-l p{margin:0;color:var(--mu);max-width:52ch}
+@media(hover:hover) and (pointer:fine){.cot-b button:not(.on):hover{border-color:#777}.cx-t:not(:disabled):hover{border-color:#777}}
+@media(max-width:980px){.cot-b{grid-template-columns:repeat(3,1fr)}.cot-g{grid-template-columns:1fr}.cot-r{position:static}}
+@media(max-width:760px){
+ .cot-h,.ent{grid-template-columns:1fr;gap:18px}.ent-h{position:static}
+ .cot-b{grid-template-columns:1fr 1fr}.cot-b button:last-child{grid-column:1/-1}
+ .cot-x{grid-template-columns:1fr}
+ .cx{grid-template-columns:1fr auto;row-gap:4px}.cx-p{grid-row:2;grid-column:1}.cx-t,.cx-q{grid-row:1/3;grid-column:2}
+}
 </style>
 </head>
 <body data-v="home">
@@ -589,6 +647,7 @@ button{font-family:inherit}
  <div class="sheet alt" data-tone="light"><div class="wrap">
   <h2>Preguntas frecuentes</h2>
   <div class="faq">
+   <details><summary>¿Los precios de los planes son fijos?</summary><p>Son referenciales. Si tu página es más sencilla cuesta menos, y si quieres más funciones cuesta más. Usa el cotizador de la sección Páginas web o escríbenos y te damos el precio exacto.</p></details>
    <details><summary>¿Necesito tener fotos o textos listos?</summary><p>No es obligatorio. Te ayudamos a ordenar lo que tengas y a escribir lo que falte.</p></details>
    <details><summary>¿Qué son el dominio y el hosting?</summary><p>El dominio es el nombre de tu página (por ejemplo, tunegocio.com) y el hosting es donde vive en internet. Con la membresía van incluidos; sin ella, se pagan aparte al costo.</p></details>
    <details><summary>¿Qué incluye la membresía?</summary><p>Dominio y hosting, candado de seguridad, copias de seguridad, soporte por WhatsApp y cambios cada mes en fotos, precios y productos. El plan Plus suma diseños para tus redes, banners de promociones y un reporte de visitas.</p></details>
@@ -628,6 +687,43 @@ button{font-family:inherit}
  </div>
  <h2 class="mt">Planes</h2>
  <div data-rail="plans"></div>
+ <p class="pnote">Estos precios son <b>referenciales</b>: así se manejan los tres planes. Si tu página es más sencilla, cuesta menos; si quieres más cosas, sube. <a href="#cotiza" data-goto="cotiza">Cotiza la tuya</a></p>
+
+ <section class="cot" id="cotiza">
+  <div class="cot-h">
+   <h2>Cotiza tu página</h2>
+   <p class="sub">Arma la página que necesitas y mira un precio estimado al instante. Después lo revisamos juntos por WhatsApp y te confirmamos el precio final antes de empezar.</p>
+  </div>
+  <div class="cot-g">
+   <div class="cot-f">
+    <p class="cot-l">¿Qué tan grande es tu página?</p>
+    <div class="cot-b" id="cotB" role="radiogroup" aria-label="Tamaño de la página"></div>
+    <p class="cot-l">¿Qué le agregamos?</p>
+    <div class="cot-x" id="cotX"></div>
+    <label class="cot-l" for="cotT">¿Algo más? Cuéntanos con tus palabras</label>
+    <textarea id="cotT" rows="3" placeholder="Ej.: quiero que mis clientes puedan reservar cita y ver mis trabajos anteriores"></textarea>
+   </div>
+   <aside class="cot-r" aria-live="polite">
+    <p class="cot-k">Precio estimado</p>
+    <p class="cot-p" id="cotP">$0</p>
+    <ul class="cot-s" id="cotS"></ul>
+    <a class="btn wa cot-go" id="cotGo" href="#" target="_blank" rel="noopener">Pedir cotización por WhatsApp</a>
+    <p class="cot-n">Es un estimado. El precio final lo confirmamos contigo cuando veamos lo que necesitas.</p>
+   </aside>
+  </div>
+ </section>
+
+ <section class="ent">
+  <div class="ent-h">
+   <h2>Así te entregamos tu página</h2>
+   <p class="sub">No solo te mandamos un enlace. Esto recibes cuando terminamos:</p>
+   <div class="ent-t">
+    <div><b>50% para empezar</b><span>y 50% cuando la apruebes</span></div>
+    <div><b>2 rondas</b><span>de cambios incluidas</span></div>
+   </div>
+  </div>
+  <ul class="ent-l"><li class="rv"><svg class="ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><div><b>En tu propio dominio</b><p>Publicada en tunegocio.com con candado de seguridad (HTTPS). El dominio queda a tu nombre.</p></div></li><li class="rv"><svg class="ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><div><b>Probada antes de entregar</b><p>La revisamos en celular y en computadora, botón por botón, antes de que la veas terminada.</p></div></li><li class="rv"><svg class="ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><div><b>Reporte de calidad</b><p>Te pasamos el reporte de Google PageSpeed con la puntuación de velocidad, SEO y accesibilidad de tu página.</p></div></li><li class="rv"><svg class="ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><div><b>El código es tuyo</b><p>Te damos acceso al repositorio en GitHub con el código limpio. Si algún día te cambias, te llevas tu página.</p></div></li><li class="rv"><svg class="ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><div><b>Te enseñamos a usarla</b><p>Una videollamada corta, grabada, para que sepas cómo funciona y qué puedes pedirnos después.</p></div></li><li class="rv"><svg class="ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><div><b>Acta de entrega firmada</b><p>Un documento con lo que acordamos y lo que te entregamos. Sin letras pequeñas.</p></div></li></ul>
+ </section>
  <h2 class="mt">Membresía mensual</h2>
  <div data-rail="memb"></div>
  <p class="mnote"><span data-promo-only><b>Apertura: primer mes gratis.</b> </span>Pago anual: pagas 10 meses y recibes 12. Con la membresía, el dominio y el hosting van incluidos; sin ella, se pagan aparte al costo (un .com cuesta cerca de $15 al año).</p>
@@ -1025,6 +1121,52 @@ $('#f').addEventListener('submit',e=>{
 (()=>{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)document.body.dataset.tone=e.target.dataset.tone}),{rootMargin:'-50% 0px -50% 0px'});
   document.querySelectorAll('#v-home [data-tone]').forEach(el=>io.observe(el))})();
 if(!PROMO)document.querySelectorAll('[data-ptp]').forEach(e=>e.textContent='$99');
+
+/* Cotizador de páginas (precios referenciales: cambia aquí) */
+(function(){
+ const B=[
+  {k:'exp',n:'Exprés',d:'Una pantalla con tu info, WhatsApp, ubicación y redes',promo:49,normal:59},
+  {k:'ini',n:'Inicio',d:'Una página con hasta 8 productos o servicios',promo:79,normal:99},
+  {k:'cat',n:'Catálogo',d:'Tu catálogo completo con pedido por WhatsApp',promo:149,normal:179,nfc:1},
+  {k:'neg',n:'Negocio',d:'Varias secciones para mostrar todo tu negocio',promo:249,normal:299,nfc:1},
+  {k:'med',n:'A medida',d:'Varias páginas o funciones especiales',promo:349,normal:399,desde:1,nfc:1}];
+ const X=[
+  {k:'prod',n:'20 productos más',p:20,q:1},
+  {k:'sec',n:'Sección extra (galería, equipo, opiniones…)',p:15,q:1},
+  {k:'res',n:'Reservas o citas por WhatsApp',p:30},
+  {k:'eng',n:'Versión en inglés',p:40},
+  {k:'logo',n:'Logo sencillo',p:35},
+  {k:'foto',n:'Retoque de fotos (hasta 20)',p:20},
+  {k:'nfc',n:'Tarjeta NFC de reseñas',p:20},
+  {k:'urg',n:'Entrega urgente',p:25}];
+ const pr=b=>PROMO?b.promo:b.normal;
+ let base=1;const st={};X.forEach(x=>st[x.k]=0);
+ const nfcP=()=>B[base].nfc?0:(B[base].k==='ini'?15:20);
+ const bB=$('#cotB'),bX=$('#cotX');if(!bB)return;
+ bB.innerHTML=B.map((b,i)=>`<button type="button" role="radio" data-i="${i}"><b>${b.n}</b><span>${b.d}</span><em>${b.desde?'desde ':''}$${pr(b)}</em></button>`).join('');
+ bX.innerHTML=X.map(x=>`<div class="cx" data-k="${x.k}"><span class="cx-n">${x.n}</span><span class="cx-p"></span>${x.q?`<span class="cx-q"><button type="button" data-d="-1" aria-label="Quitar">−</button><output>0</output><button type="button" data-d="1" aria-label="Agregar">+</button></span>`:`<button type="button" class="cx-t" aria-pressed="false">Agregar</button>`}</div>`).join('');
+ function draw(){
+  bB.querySelectorAll('button').forEach((b,i)=>{b.setAttribute('aria-checked',i===base);b.classList.toggle('on',i===base)});
+  let tot=pr(B[base]);const lines=[`${B[base].n}: $${pr(B[base])}`];
+  X.forEach(x=>{const el=bX.querySelector(`[data-k="${x.k}"]`);const p=x.k==='nfc'?nfcP():x.p;
+   el.querySelector('.cx-p').textContent=x.k==='nfc'&&!p?'incluida':`+$${p}${x.q?' c/u':''}`;
+   if(x.q){el.querySelector('output').textContent=st[x.k]}else{const t=el.querySelector('.cx-t');const on=x.k==='nfc'&&!p?true:!!st[x.k];t.setAttribute('aria-pressed',on);t.textContent=on?'Agregado':'Agregar';t.disabled=x.k==='nfc'&&!p}
+   el.classList.toggle('on',(x.k==='nfc'&&!p)||st[x.k]>0);
+   const n=x.k==='nfc'&&!p?1:st[x.k];
+   if(n){const c=p*n;tot+=c;lines.push(`${x.n}${x.q&&n>1?' x'+n:''}: ${c?'$'+c:'incluida'}`)}});
+  $('#cotP').textContent=(B[base].desde?'desde ':'')+'$'+tot;
+  $('#cotS').innerHTML=lines.map(l=>`<li>${l}</li>`).join('');
+  const txt=$('#cotT').value.trim();
+  $('#cotGo').href=WAURL((PROMO?'Hola STELUZZ, APERTURA. ':'Hola STELUZZ. ')+`Quiero cotizar mi página.\n\n${lines.join('\n')}\nEstimado: ${(B[base].desde?'desde ':'')}$${tot}`+(txt?`\n\nLo que necesito: ${txt}`:''));
+ }
+ bB.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;base=+b.dataset.i;draw()});
+ bB.addEventListener('keydown',e=>{if(!/Arrow(Left|Right|Up|Down)/.test(e.key))return;e.preventDefault();base=(base+(/Right|Down/.test(e.key)?1:-1)+B.length)%B.length;draw();bB.children[base].focus()});
+ bX.addEventListener('click',e=>{const row=e.target.closest('.cx');if(!row)return;const k=row.dataset.k;const d=e.target.closest('[data-d]');
+  if(d){st[k]=Math.max(0,Math.min(10,st[k]+ +d.dataset.d))}else if(e.target.closest('.cx-t')){st[k]=st[k]?0:1}draw()});
+ $('#cotT').addEventListener('input',draw);
+ document.querySelectorAll('[data-goto="cotiza"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();$('#cotiza').scrollIntoView({behavior:'smooth'})}));
+ draw();
+})();
 </script>
 </body>
 </html>
