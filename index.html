@@ -562,6 +562,21 @@ button{font-family:inherit}
  .cot-x{grid-template-columns:1fr}
  .cx{grid-template-columns:1fr auto;row-gap:4px}.cx-p{grid-row:2;grid-column:1}.cx-t,.cx-q{grid-row:1/3;grid-column:2}
 }
+
+/* Proyectos */
+#proyectos{padding:40px 0 120px;scroll-margin-top:44px}
+.py-g{display:grid;grid-template-columns:1.28fr .92fr;gap:28px;align-items:start;margin-top:34px}
+.py{display:block;color:inherit;text-decoration:none}
+.py:nth-child(2){margin-top:110px}
+.py-v{display:block;overflow:hidden;aspect-ratio:4/3;border-radius:14px;background:#d9d6cf;border:1px solid var(--ln)}
+.py-v img{display:block;width:100%;height:auto;transition:transform 1.1s var(--eio)}
+.py h3{font-size:clamp(1.9rem,3.4vw,2.8rem);font-weight:800;text-transform:uppercase;margin:20px 0 6px}
+.py p{color:var(--mu);margin:0 0 12px;max-width:44ch}
+.py b{font-weight:700;text-decoration:underline;text-underline-offset:4px}
+@media(hover:hover) and (pointer:fine){.py:hover .py-v img{transform:translateY(var(--py));transition:transform 5s var(--eio)}}
+@media(hover:none){@supports(animation-timeline:view()){.py-v img{animation:pypan linear both;animation-timeline:view();animation-range:entry 100% exit 20%}@keyframes pypan{to{transform:translateY(var(--py))}}}}
+@media(max-width:760px){#proyectos{padding:20px 0 80px}.py-g{grid-template-columns:1fr;gap:44px}.py:nth-child(2){margin-top:0}}
+@media(prefers-reduced-motion:reduce){.py-v img{transform:none!important}}
 </style>
 </head>
 <body data-v="home">
@@ -575,7 +590,7 @@ button{font-family:inherit}
  <span id="where">Inicio</span>
  <button class="mbtn" id="mbtn" aria-label="Abrir menú" aria-expanded="false"><i></i><i></i></button>
 </div>
-<div class="menu" id="menu"><a href="#home">Inicio</a><a href="#web">Páginas web</a><a href="#pcs">Computadoras</a><a href="#nfc">Tarjetas NFC</a><a href="#contacto">Contacto</a></div>
+<div class="menu" id="menu"><a href="#home">Inicio</a><a href="#proyectos">Proyectos</a><a href="#web">Páginas web</a><a href="#pcs">Computadoras</a><a href="#nfc">Tarjetas NFC</a><a href="#contacto">Contacto</a></div>
 
 <main>
 <!-- INICIO -->
@@ -607,6 +622,14 @@ button{font-family:inherit}
     <div class="nt"><b>Pedido</b>Pizza familiar para llevar</div>
    </div>
    <span class="oi" style="background:#25d366"><svg viewBox="0 0 32 32"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm5.8 15.7c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.6.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.4 14.6 14.6 0 0 0 5.6 5c2.1.9 2.9 1 4 .8a3.4 3.4 0 0 0 2.2-1.6c.3-.6.3-1.3.2-1.6-.1-.2-.3-.2-.6-.4z"/></svg></span><span class="oi" style="background:#fff"><svg viewBox="0 0 24 24"><path fill="#ff9e3d" d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg></span><span class="oi" style="background:#fff"><svg viewBox="0 0 24 24"><path fill="#e5484d" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></span><span class="oi" style="background:#0d0d0d"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 10.4a1 1 0 0 0 1 .8h8.9a1 1 0 0 0 1-.8L20 8H6.2"/><circle cx="9" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg></span><span class="oi" style="background:#fff"><svg viewBox="0 0 24 24" fill="none" stroke="#0d0d0d" stroke-width="2.4" stroke-linecap="round"><path d="M5 10a10 10 0 0 1 14 0"/><path d="M8 13.5a5.5 5.5 0 0 1 8 0"/><circle cx="12" cy="17" r="1.4" fill="#0d0d0d"/></svg></span><span class="oi" style="background:#fff"><svg viewBox="0 0 24 24" fill="none" stroke="#0d0d0d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></svg></span>
+  </div>
+ </div></section>
+ <section id="proyectos" data-tone="light"><div class="wrap">
+  <h2>Páginas que puedes probar</h2>
+  <p class="sub">Ábrelas y úsalas como si fueras un cliente.</p>
+  <div class="py-g">
+   <a class="py" href="proyectos/gm/" target="_blank" rel="noopener"><span class="py-v"><img src="img/proyecto-gm.jpg" width="1100" height="3094" style="--py:-52%" loading="lazy" alt="Página para Servicio Automotriz GM con un auto clásico en la portada"></span><h3>Servicio Automotriz GM</h3><p>Propuesta para un taller de Quito, con videos y fotos reales de su trabajo.</p><b>Abrir la página del taller</b></a>
+   <a class="py" href="proyectos/altura/" target="_blank" rel="noopener"><span class="py-v"><img src="img/proyecto-altura.jpg" width="1100" height="2320" style="--py:-38%" loading="lazy" alt="Tienda de ropa ALTURA con un armador de outfits"></span><h3>Altura</h3><p>Tienda de ropa de ejemplo: arma un outfit, elige talla y el pedido sale por WhatsApp.</p><b>Abrir la tienda</b></a>
   </div>
  </div></section>
  <div class="sheet" id="mundos" data-tone="dark"><div class="wrap">
@@ -860,7 +883,7 @@ const V=['web','pcs','nfc'],P=$('#portal'),BG={web:'#0a0a0a',pcs:'#f3f5f4',nfc:'
 function route(){
   const h=location.hash.slice(1);
   if(h==='contacto'){$('#'+h).scrollIntoView();return}
-  if(h==='mundos'){if(document.body.dataset.v!=='home'){document.body.dataset.v='home';$('#where').textContent='Inicio';document.querySelectorAll('.view').forEach(s=>s.classList.toggle('on',s.id==='v-home'))}$('#mundos').scrollIntoView();return}
+  if(h==='mundos'||h==='proyectos'){if(document.body.dataset.v!=='home'){document.body.dataset.v='home';$('#where').textContent='Inicio';document.querySelectorAll('.view').forEach(s=>s.classList.toggle('on',s.id==='v-home'))}$('#'+h).scrollIntoView();return}
   if(h==='planes'){document.body.dataset.v='web';$('#where').textContent='Páginas web';document.querySelectorAll('.view').forEach(s=>s.classList.toggle('on',s.id==='v-web'));setTimeout(()=>document.querySelector('#v-web [data-rail=plans]').scrollIntoView({block:'center'}),60);return}
   const v=V.includes(h)?h:'home';
   document.body.dataset.v=v;if(v==='home')document.body.dataset.tone='light';$('#where').textContent={home:'Inicio',web:'Páginas web',pcs:'Computadoras',nfc:'Tarjetas NFC'}[v];
